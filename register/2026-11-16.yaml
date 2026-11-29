@@ -184,7 +184,7 @@ items:
   - id: 2026-11-16-us-004
     jurisdiction: US
     regulator: Federal Bureau of Investigation, Internet Crime Complaint Center
-    regulator_short: DOJ
+    regulator_short: FBI
     instrument_type: advisory
     title: >-
       On 13 November the FBI warned on AI-run intrusion tooling
