@@ -22,7 +22,7 @@ items:
     effective: null
     deadline: null
     deadline_type: null
-    source_url: https://ofac.treasury.gov/recent-actions
+    source_url: https://ofac.treasury.gov/recent-actions/20260818
     verified: 2026-11-19
 
     entity_scope:
@@ -56,8 +56,11 @@ items:
       2026-11-19 corrected two claims: designations were made on 18 and 20 August
       only, not on 21 August; and the Venezuela licences of 21 August were new
       issuances, so the earlier statement that Venezuela licences moved twice inside a
-      fortnight is not supported by these pages. The source_url is OFAC's undated
-      listing, which no longer shows August; the dated pages are cited in reference.
+      fortnight is not supported by these pages. On 2026-11-29 source_url was
+      re-pointed from OFAC's undated recent-actions listing, which no longer shows
+      August, to the dated page for 18 August, the first of the three action sets and
+      the record's published date; that page shows a release date of 08/18/2026. The
+      pages for 20 and 21 August are cited in reference.
 
     required_action: >-
       Re-check the text of any Venezuela- and Russia-related general licence
@@ -74,16 +77,14 @@ items:
     regulator_short: FCA
     instrument_type: supervisory_statement
     title: >-
-      FCA warns on unregulated mini-bonds and loan notes, and states an
-      expectation that banks, PSPs and professional firms report suspicious
-      distribution
+      On 20 August 2026, the FCA warned on unregulated mini-bonds
     reference: null
     published: 2026-08-20
     effective: null
     deadline: null
     deadline_type: null
     source_url: https://www.fca.org.uk/news/press-releases/consumers-warned-beware-risky-mini-bonds-and-loan-notes
-    verified: 2026-08-24
+    verified: 2026-11-29
 
     entity_scope:
       - credit_institutions
@@ -99,16 +100,29 @@ items:
       reach: 4
 
     rationale: >-
-      A consumer warning on unregulated loan notes and mini-bonds, using the
-      failure of litigation funder Woodville Consultants Ltd as the case study;
-      the FCA states it has issued over 1,200 warnings in 2026. Marketing
-      speculative illiquid securities to retail investors has been banned since
-      1 January 2021. The industry-facing part is the significant one: the FCA
-      cannot supervise an issuer outside the perimeter, so it supervises the
-      firms that touch the money instead, and names banks, payment providers,
-      lawyers, accountants and auditors as expected to report suspicious
-      distribution. Affected customers have no FOS or FSCS recourse, which
-      concentrates recovery pressure on whoever remains solvent and regulated.
+      A consumer warning on loan notes and mini-bonds issued by unregulated
+      companies, using the recent failure of litigation funder Woodville
+      Consultants Ltd, which raised capital from retail investors through
+      unregulated loan notes, as the example. The FCA states it has issued more
+      than 1,200 warnings so far this year, and that marketing of speculative
+      illiquid securities, including mini-bonds and loan notes, to retail
+      investors has been permanently banned since 1 January 2021. It lists the
+      practices it sees, including unregulated introducers taking large fees,
+      consumers encouraged to certify themselves as experienced or wealthy, trust
+      structures used to stay outside FCA rules, and claimed associations with an
+      FCA regulated firm to suggest legitimacy. The industry-facing part: the FCA
+      encourages anyone involved in distributing or funding high-risk investments
+      to report anything suspicious, naming regulated firms, banks, payment firms,
+      lawyers, accountants and auditors. Investors are unlikely to be able to take
+      complaints to the Financial Ombudsman Service or claim from the FSCS unless
+      they dealt with an authorised person and the complaint relates to a regulated
+      activity. Verification on 2026-11-29 corrected three claims: the page
+      encourages reporting rather than stating an expectation; it does not say the
+      FCA supervises the firms that touch the money because it cannot reach the
+      issuer, which was this record's inference; and recourse is unlikely rather
+      than absent. Actionability 3 is left unchanged on this pass, but the page
+      supports it less strongly than the earlier wording did, and a reading at 2
+      is defensible.
 
     required_action: >-
       Confirm whether the FCA warning list is an input to adverse-media and
@@ -288,15 +302,16 @@ items:
     regulator_short: ESMA
     instrument_type: consultation_paper
     title: >-
-      ESMA consults on the reporting framework for clearing activity at
-      recognised third-country CCPs
-    reference: null
+      On 18 August 2026, ESMA consulted on non-EU CCP reporting
+    reference: >-
+      ESMA12-2121844265-6008, Consultation paper on the reporting framework under
+      EMIR for clearing activity at recognised third-country CCPs
     published: 2026-08-18
     effective: null
     deadline: 2026-10-12
     deadline_type: consultation_close
     source_url: https://www.esma.europa.eu/press-news/esma-news/esma-consults-reporting-framework-clearing-activity-recognised-third-country
-    verified: 2026-08-24
+    verified: 2026-11-29
 
     entity_scope:
       - credit_institutions
@@ -311,13 +326,23 @@ items:
       reach: 3
 
     rationale: >-
-      A consultation on how clearing activity at recognised third-country CCPs
-      is to be reported. Low current materiality and high forward significance —
-      the two are not the same thing. Reporting frameworks are how a supervisor
-      assembles an evidence base before acting, and the question this one is
-      built to answer is how much EU clearing still sits outside the EU. The
-      obligation arriving now is data collection. Any relocation pressure would
-      arrive later, on the strength of what the data shows.
+      A consultation on a proposed annual reporting framework under EMIR for
+      clearing activity at recognised third-country CCPs, set out as draft RTS and
+      ITS. The reporting obligation would apply to clearing members and clients
+      that clear through recognised third-country CCPs. The stated objective is a
+      structured and consistent overview of the scale, characteristics and risk
+      profile of EU firms' exposures to those CCPs, contributing to the monitoring
+      framework established under EMIR 3, and the proposal seeks to reuse
+      information already reported and limit new requirements to what is not
+      already available to ESMA or competent authorities. Feedback was invited by
+      12 October 2026, after which ESMA will prepare a Final Report. Low current
+      materiality and high forward significance, which are not the same thing:
+      the obligation arriving now is data collection, and reporting frameworks are
+      how a supervisor assembles an evidence base before acting. Verification on
+      2026-11-29 removed two claims the page does not make: that the framework is
+      built to measure how much EU clearing sits outside the EU, and that
+      relocation pressure may follow. The page frames the purpose as visibility of
+      exposures, under a simplification and burden reduction heading.
 
     required_action: >-
       Consider responding. Feedback on the reporting framework, templates and
@@ -332,14 +357,14 @@ items:
     regulator_short: FCA
     instrument_type: supervisory_statement
     title: >-
-      FCA appoints financial services attachés to Mumbai and Abu Dhabi
+      On 17 August 2026, the FCA named India and UAE attachés
     reference: null
     published: 2026-08-17
     effective: null
     deadline: null
     deadline_type: null
-    source_url: https://www.fca.org.uk/news/press-releases/fca-expands-global-presence-new-attaches-india-and-uae
-    verified: 2026-08-24
+    source_url: https://www.fca.org.uk/news/press-releases/fca-expands-global-presence-new-attaches-india-uae
+    verified: 2026-11-29
 
     entity_scope:
       - all_regulated_firms
@@ -354,14 +379,22 @@ items:
     rationale: >-
       Recorded rather than briefed. The rubric excludes routine personnel
       announcements, and on its face this is one; it is kept because the
-      postings are structural rather than personal. Sabina Saini takes post at
-      the British Deputy High Commission in Mumbai from 10 August and Darine
-      Obeid at the British Embassy in Abu Dhabi from 31 August, into two of the
-      highest-volume, highest-scrutiny corridors into UK financial services. The
-      stated remit is trade and investment promotion and the release does not
-      mention financial crime. Permanent presence in a jurisdiction tends to
-      precede improved information flow, which tends to precede better-informed
-      supervisory questions. Nothing follows from this today.
+      postings are structural rather than personal. Sabina Saini, based at the
+      British Deputy High Commission in Mumbai, started on 10 August 2026, and
+      Darine Obeid, based at the British Embassy in Abu Dhabi, was starting on 31
+      August 2026. They join existing attachés in Washington DC, Brussels,
+      Singapore and the Asia-Pacific. The stated remit is to advance the UK's
+      interests on financial services policy, support international co-operation
+      and drive exports and investment into the UK; financial crime is not part of
+      the stated remit, though Darine Obeid's biography records engagement on
+      financial crime, operational resilience and AI in FCA supervision. Permanent
+      presence in a jurisdiction tends to precede improved information flow, which
+      tends to precede better-informed supervisory questions. Nothing follows from
+      this today. Verification on 2026-11-29 corrected the statement that the
+      release does not mention financial crime, removed an unsupported description
+      of the two corridors as the highest-volume and highest-scrutiny into UK
+      financial services, and updated source_url to the address the page now
+      resolves to.
 
     required_action: >-
       Monitor only. Note for the next review of the high-risk jurisdiction
