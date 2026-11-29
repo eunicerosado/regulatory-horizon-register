@@ -23,7 +23,7 @@ items:
     deadline: null
     deadline_type: null
     source_url: https://ofac.treasury.gov/recent-actions/20260818
-    verified: 2026-11-19
+    verified: 2026-11-29
 
     entity_scope:
       - all_regulated_firms
@@ -45,7 +45,7 @@ items:
       Iran-related designations, including an Ecuador-based cocaine trafficking
       network designated under Executive Order 14059 with several members also
       designated under Executive Order 13224, a Hizballah and IRGC-Qods Force cash
-      network, and Cuban state-owned enterprises, together with Russia-related General
+      network, and Cuba-related individuals and entities, together with Russia-related General
       License 131I and amended FAQs 1224, 1225 and 1265. On 21 August: no
       designations, but new Venezuela General Licenses 61 and 62 on telecommunications
       and FAQ 1266. The designations are routine list maintenance. The licence churn
@@ -60,7 +60,13 @@ items:
       re-pointed from OFAC's undated recent-actions listing, which no longer shows
       August, to the dated page for 18 August, the first of the three action sets and
       the record's published date; that page shows a release date of 08/18/2026. The
-      pages for 20 and 21 August are cited in reference.
+      pages for 20 and 21 August are cited in reference. On 2026-11-29 all three
+      pages were re-read against this record: the 18 August page lists two
+      individuals and one British Virgin Islands company; the 20 August page amends
+      FAQs 1224, 1225 and 1265 and lists the Cuba-related designations under
+      Executive Order 14404 without describing the entities as state-owned, so that
+      description was removed. The Hizballah courier network in this release is also
+      recorded on its own at 2026-08-25-us-004.
 
     required_action: >-
       Re-check the text of any Venezuela- and Russia-related general licence
