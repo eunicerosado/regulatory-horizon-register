@@ -200,7 +200,7 @@ items:
       - operations
 
     scores:
-      actionability: 3
+      actionability: 5
       reach: 4
 
     rationale: >-
@@ -216,6 +216,8 @@ items:
       not trade-based layering. The exchange-house element carries the most
       read-across for European and UK firms, where the exposure is rarely the
       courier but the money service business banked three steps down the chain.
+      Actionability is 5 under the rule for OFAC designations recorded in rubric.md
+      on 2026-11-29; the record was first scored 3.
 
     required_action: >-
       Beyond list ingestion, test whether correspondent due diligence on money
