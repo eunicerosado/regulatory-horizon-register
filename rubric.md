@@ -29,6 +29,13 @@ lesson is real but confined to a narrow population or activity, 2. The test is
 whether a firm outside the matter has something to do differently, not the size
 of the penalty.
 
+**Sanctions designations.** An OFAC designation that creates an immediate
+blocking obligation scores 5, whatever its practical effect on any one firm. The
+obligation is binding and immediate: from the moment of listing, property must be
+blocked and reported, and dealings with it are generally prohibited. Where the practical effect is narrow,
+because the designated persons sit in a corridor or sector few firms touch, that
+belongs in the rationale rather than in a lower score.
+
 ## Axis 2 — Reach
 
 *How much of the regulated population does it touch?*
@@ -97,3 +104,10 @@ practice applied since the register opened: an enforcement outcome that
 establishes a generalisable supervisory expectation scores 3, a narrow one 2, and
 one that generalises not at all 1. No existing record was rescored; the guidance
 describes what the scores already reflect.
+
+2026-11-29: Actionability guidance added for sanctions designations: an OFAC
+designation creating an immediate blocking obligation scores 5, with any narrow
+practical effect recorded in the rationale. Earlier OFAC designation records had
+been scored 5, 4 and 3 across comparable actions. The three scored below 5,
+2026-08-25-us-004, 2026-11-02-us-002 and 2026-11-16-us-002, were moved to 5 on
+this date; reach was not changed.
