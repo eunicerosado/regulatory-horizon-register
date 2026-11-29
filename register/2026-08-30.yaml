@@ -22,16 +22,16 @@ items:
     regulator_short: OFAC
     instrument_type: sanctions_action
     title: >-
-      OFAC designates a UK-proscribed protest group, an Italian hosting
-      provider and an advocacy network under EO 13224, with a wind-down
-      general licence
-    reference: null
+      On 26 August 2026, OFAC listed three groups and two leaders
+    reference: >-
+      Executive Order 13224, as amended; Treasury press release sb0616; OFAC recent
+      actions 20260826
     published: 2026-08-26
     effective: null
     deadline: null
     deadline_type: null
     source_url: https://home.treasury.gov/news/press-releases/sb0616
-    verified: 2026-08-30
+    verified: 2026-11-29
 
     entity_scope:
       - all_regulated_firms
@@ -46,20 +46,24 @@ items:
       reach: 4
 
     rationale: >-
-      Three organisations designated - Autistici Inventati (Italy), Palestine
-      Action (UK) and Masar Badil - plus two individuals in Germany and Brazil.
-      Counter Terrorism General License 36 authorises wind-down of transactions
-      involving Autistici Inventati; Russia-related GL 104B was amended the same
-      day. The list ingestion is routine. The exposure is not: none of these is
-      a financial institution, so matches surface where screening and monitoring
-      are least tuned - donation and grant flows, card and subscription
-      payments, hosting and domain fees, small supplier invoices. Most
-      transaction monitoring de-prioritises all of those by value. The
-      cross-border limb is separate and is the one that catches UK and EU firms:
-      EO 13224 bites on US nexus, so a firm clearing USD now carries a US
-      obligation over a UK-based entity while its domestic listing position
-      remains a different question with a different answer. A wind-down licence
-      exists because counterparties have live contracts.
+      OFAC designated three organisations under Executive Order 13224, as amended:
+      Autistici Inventati, an Italy-based organisation Treasury says provides technology
+      tools and services including website hosting, encrypted email and chat to violent
+      left-wing groups and to the PKK; Palestine Action, a UK-based organisation
+      proscribed by the UK in July 2025, an action Treasury says this complements; and
+      Masar Badil, which Treasury describes as a front for the Samidoun Palestinian
+      Prisoner Solidarity Network, itself sanctioned in October 2024 as a front for the
+      PFLP. Two leaders of Masar Badil, based in Germany and Brazil, were also designated.
+      The recent-actions page issued Counter Terrorism General License 36 authorising
+      wind-down of transactions involving Autistici Inventati, and Russia-related General
+      License 104B on imports of certain diamonds. None of the three is a financial
+      institution, so matches are likely to surface in donation, subscription, hosting and
+      small supplier payments, which monitoring often de-prioritises by value. For a firm
+      with US nexus, the US obligation now applies alongside whatever its own
+      jurisdiction's position is. Verification on 2026-11-29 replaced the description of
+      Masar Badil as an advocacy network with Treasury's description, and removed a
+      statement that a firm's domestic listing position has a different answer, which the
+      release does not support; for Palestine Action the release records UK proscription.
 
     required_action: >-
       Run this week's additions against supplier, payee and grant files, not
@@ -78,15 +82,15 @@ items:
     regulator_short: OFAC
     instrument_type: sanctions_action
     title: >-
-      Eight Venezuela-related general licences amended in one day, the third
-      round of Venezuela general licence churn in three weeks
-    reference: null
+      On 27 August 2026, OFAC amended eight Venezuela licences
+    reference: >-
+      OFAC recent actions 20260827
     published: 2026-08-27
     effective: null
     deadline: null
     deadline_type: null
     source_url: https://ofac.treasury.gov/recent-actions/20260827
-    verified: 2026-08-30
+    verified: 2026-11-29
 
     entity_scope:
       - credit_institutions
@@ -102,25 +106,27 @@ items:
       reach: 4
 
     rationale: >-
-      GL 46D, 47B, 48C, 50C, 51C, 52B, 54B and 61A all reissued on 27 August,
-      covering oil and petrochemicals, diluents, oil and gas sector operations,
-      minerals including gold, PdVSA, and telecommunications. Two new FAQs, two
-      amended, one archived. No expiry dates on the recent-actions page. This is
-      the same failure mode recorded at 2026-08-23-us-002, now on its third
-      round: an amended general licence keeps its number and changes its text,
-      while internal permissions are almost always recorded as "permitted under
-      GL 46" with the letter dropped. Any Venezuela-related approval granted
-      before 27 August was granted against superseded conditions. The control
-      that would catch this - a register tying each live relationship to a
-      specific licence version so an amendment triggers re-check rather than a
-      filing - is dull, rarely built, and invisible to every screening test.
+      OFAC reissued eight Venezuela-related general licences on 27 August: 46D on
+      Venezuelan-origin oil or petrochemical products, 47B on sales of US-origin diluents,
+      48C on the supply of certain items and services, 50C on oil or gas sector operations
+      of certain entities, 51C on minerals including gold, 52B on PdVSA, 54B on items and
+      services for minerals operations, and 61A on telecommunications. It issued FAQs 1267
+      and 1268, amended FAQs 1233 and 1244 and archived FAQ 1260. The page prints no
+      expiry dates. General License 61 had been issued on 21 August, recorded at
+      2026-08-23-us-002, so 61A amends a licence six days old. An amended general licence
+      keeps its number and changes its text, so any internal permission recorded against a
+      licence number without its letter now points at superseded text; a register tying
+      each relationship to a licence version is the control that catches it. Verification
+      on 2026-11-29 removed the description of this as the third round of Venezuela
+      general licence churn in three weeks, which the 23 August sweep had already found
+      unsupported, and a statement that every approval granted before 27 August was
+      granted against superseded conditions, which overstates what the page shows.
 
     required_action: >-
-      Re-read the text of each Venezuela general licence currently relied on
-      rather than confirming the number is still current, and re-approve
-      against the 27 August version. Identify who owns general licence version
-      tracking and whether it lives in a controlled system or a spreadsheet.
-      Treat this as the third occurrence, not an isolated one.
+      Re-read the text of each Venezuela general licence currently relied on rather than
+      confirming the number is still current, and re-approve against the 27 August
+      version. Identify who owns general licence version tracking and whether it lives in
+      a controlled system or a spreadsheet.
 
     status: open
     supersedes: 2026-08-23-us-002
@@ -131,15 +137,16 @@ items:
     regulator_short: FinCEN
     instrument_type: rule_proposed
     title: >-
-      FinCEN proposes a section 311 rule severing Banque Misr UAE from US
-      correspondent banking, reaching into nested correspondent chains
-    reference: null
+      On 28 August 2026, FinCEN moved to cut off Banque Misr UAE
+    reference: >-
+      FinCEN notice of proposed rulemaking under section 311 of the USA PATRIOT Act,
+      Banque Misr UAE
     published: 2026-08-28
     effective: null
     deadline: null
     deadline_type: null
     source_url: https://www.fincen.gov/news/news-releases/fincen-proposes-rule-would-revoke-banque-misr-uaes-correspondent-banking-access
-    verified: 2026-08-30
+    verified: 2026-11-29
 
     entity_scope:
       - credit_institutions
@@ -155,23 +162,25 @@ items:
       reach: 4
 
     rationale: >-
-      A finding that Banque Misr in the UAE is a financial institution of
-      primary money laundering concern, proposed under section 311 of the USA
-      PATRIOT Act and placed within Operation Economic Outcast. It would
-      prohibit US institutions from opening or maintaining a correspondent
-      account for the bank and require reasonable steps not to process
-      transactions involving it through any foreign bank's US correspondent
-      account. That second limb is the one programmes handle badly: it reaches
-      past the firm's own relationships into a correspondent's book, which is a
-      payment-filtering and due-diligence question rather than a name-screening
-      one. There is no SDN entry to ingest and no vendor feed refresh that
-      resolves it. Note the scope is deliberately narrow - the finding is
-      specific to Banque Misr's UAE operations, not the group - so a blunt block
-      on the name over-restricts a bank the rule does not cover, and
-      over-blocking carries its own supervisory conversation. Scored as a
-      proposal, not a binding obligation; on the published rubric that caps
-      actionability at 3 even though the practical exposure is the largest US
-      item this week. If the rule is finalised in current terms, rescore.
+      Under Operation Economic Outcast, FinCEN issued a notice of proposed rulemaking
+      finding that Banque Misr in the UAE is a financial institution operating outside the
+      United States of primary money laundering concern. Under section 311 of the USA
+      PATRIOT Act it proposes prohibiting US financial institutions from opening or
+      maintaining a correspondent account for, or on behalf of, Banque Misr UAE; requiring
+      reasonable steps not to process a transaction for a foreign banking institution's US
+      correspondent account that involves Banque Misr UAE; and requiring special due
+      diligence on foreign correspondent accounts reasonably designed to guard against
+      their use for such transactions. The finding and measure apply only to Banque Misr
+      UAE as defined in the notice, not to Banque Misr operations in any other country.
+      The second and third limbs reach past a firm's own relationships into its
+      correspondents' books, which makes this a payment-filtering and due diligence
+      question rather than a name-screening one, and the narrow scope means a block on the
+      group name would over-restrict. Actionability was scored 3 when this record was
+      written; register practice since 2026-10-06-us-001 scores a proposed rule not in
+      force at 2, and the score is left unchanged on this pass. Verification on 2026-11-29
+      added the special due diligence limb, and removed a statement that the published
+      rubric caps a proposal at 3, which rubric.md does not say, and a claim that this was
+      the largest US item of the week.
 
     required_action: >-
       Read the notice text directly to establish the comment period and closing
@@ -190,15 +199,16 @@ items:
     regulator_short: SEC
     instrument_type: enforcement
     title: >-
-      SEC charges 38 entities that filed false Forms ADV to appear on the
-      adviser register as legitimate US firms
-    reference: null
+      On 27 August 2026, SEC charged 38 sham adviser filers
+    reference: >-
+      SEC press release 2026-78; 38 complaints filed in the US District Court for the
+      District of Colorado
     published: 2026-08-27
     effective: null
     deadline: null
     deadline_type: null
     source_url: https://www.sec.gov/newsroom/press-releases/2026-78-sec-38-entities-feigned-legitimacy-us-advisers-through-false-filings-lure-retail-investors
-    verified: 2026-08-30
+    verified: 2026-11-29
 
     entity_scope:
       - all_regulated_firms
@@ -212,19 +222,25 @@ items:
       reach: 4
 
     rationale: >-
-      Charges under sections 204(a) and 207 of the Investment Advisers Act over
-      Forms ADV filed between 2025 and 2026. The described pattern is bogus
-      Colorado addresses with no presence, disconnected or unrelated telephone
-      numbers, near-identical ownership structures repeated across supposedly
-      unrelated exempt reporting advisers, claimed auditors that cannot be found
-      in any public registry, and fake SEC registration certificates on
-      websites. The read-across is not about advisers, it is about registers: a
-      filing register records what was submitted, not what is true, and the
-      exempt reporting adviser route is a notice rather than an authorisation.
-      "Verified on the regulator's register" appears in an enormous number of
-      onboarding files and was demonstrated here to be a check on paperwork
-      rather than on existence. Three of the four checks that would have caught
-      this take a junior analyst ten minutes.
+      The SEC charged 38 entities, alleging material misrepresentations in Forms ADV filed
+      between 2025 and 2026 to portray themselves falsely as legitimate advisory firms,
+      and failure to respond to requests to substantiate their filings; a number connected
+      to the filing system from IP addresses tracked to foreign jurisdictions. The
+      complaints allege Colorado business addresses where the defendants had no presence,
+      telephone numbers that were disconnected or belonged to unrelated businesses,
+      ownership structures and numerical data identical or nearly identical to many other
+      purported exempt reporting advisers, claimed audits by one of two accounting firms
+      neither of which appears in any public registry, and websites showing a fake SEC
+      registration certificate. Charges are under sections 204(a) and 207 of the
+      Investment Advisers Act; the SEC seeks permanent and conduct-based injunctions,
+      including against filing as exempt reporting advisers, and civil penalties. The 38
+      filings have been removed from the Commission website and an investor alert issued.
+      These are allegations. The read-across is about registers: a filing records what was
+      submitted, and an exempt reporting adviser filing is not a registration, so a
+      register entry alone is evidence of paperwork rather than existence. Verification on
+      2026-11-29 recorded that the matter is alleged, added the foreign IP and records-
+      request allegations, and removed a claim that three of four existence checks take a
+      junior analyst ten minutes, which the release does not make.
 
     required_action: >-
       Where a counterparty was accepted on the strength of a regulator register
@@ -243,15 +259,16 @@ items:
     regulator_short: FCA
     instrument_type: enforcement
     title: >-
-      FCA bans three and fines two over a Dolfin-linked scheme that produced
-      99 UK investor visas at a fifth of the required investment
-    reference: null
+      On 26 August 2026, FCA fined two over a Dolfin visa scheme
+    reference: >-
+      Final Notices to Denisz Nagy and Sanjay Maraj; Decision Notice to Roman Joukovski,
+      referred to the Upper Tribunal
     published: 2026-08-26
     effective: null
     deadline: null
     deadline_type: null
     source_url: https://www.fca.org.uk/news/press-releases/fca-bans-trio-bypass-visa-rules
-    verified: 2026-08-30
+    verified: 2026-11-29
 
     entity_scope:
       - investment_firms
@@ -267,21 +284,25 @@ items:
       reach: 4
 
     rationale: >-
-      Conduct between 2016 and 2019 at Dolfin Financial (UK) Limited: clients
-      paid around GBP 400,000 rather than making the GBP 2m investment the Home
-      Office investor visa required, and at least 99 individuals obtained visas.
-      The FCA found the scheme deliberately designed to create a false
-      impression that requirements had been met, generating at least GBP 35.5m
-      in fees. Denisz Nagy fined GBP 324,800 and banned; Sanjay Maraj fined GBP
-      122,000 and banned; Roman Joukovski banned as an undisclosed shadow
-      director and controller without approval, and has referred to the Upper
-      Tribunal. The transferable failing is the introducer channel, not the visa
-      fraud: a migration agent paid per approved application has a direct
-      financial interest in the file passing, and that conflict is usually
-      recorded as a commercial marketing arrangement rather than a control risk.
-      The shadow director finding is a governance failure no transaction
-      monitoring would surface. Conduct ending 2019, outcomes in 2026, one case
-      still live - a legacy book carries its history.
+      Between 2016 and 2019 most clients of a scheme at Dolfin Financial (UK) Limited paid
+      a fee of GBP 400,000 instead of investing GBP 2m in UK companies as the Home Office
+      investor visa rules required. The FCA found the scheme was deliberately designed to
+      create the false impression that the requirements had been met; it enabled at least
+      99 individuals to obtain investor visas and generated at least GBP 35.5m in fees for
+      Dolfin-connected businesses and the immigration agents that introduced clients.
+      Former chief executive Denisz Nagy was fined GBP 324,800 and former finance director
+      Sanjay Maraj GBP 122,000, both after a 30 per cent settlement discount, and both are
+      prohibited; the FCA found they deliberately concealed the scheme's true nature from
+      the FCA and the Home Office. The FCA has decided to ban co-founder Roman Joukovski,
+      finding he acted as a shadow director without approval and was an undisclosed
+      controller, but he has referred his Decision Notice to the Upper Tribunal, so those
+      findings are provisional and the prohibition has no effect pending the Tribunal. The
+      transferable point this register draws is the introducer channel: immigration agents
+      shared in the fees, and a fee-sharing introducer has an interest in the file passing
+      that is usually recorded as a commercial arrangement rather than a control risk.
+      Verification on 2026-11-29 corrected the statement that three were banned, since one
+      prohibition is provisional and under reference, and removed a description of the
+      agents as paid per approved application, which the release does not state.
 
     required_action: >-
       Identify introducer and referral arrangements paid per completed
@@ -299,16 +320,16 @@ items:
     regulator_short: FCA
     instrument_type: report
     title: >-
-      FCA research finds 44% of younger investors believe AI-generated
-      financial information is regulated and 32% expect compensation if it
-      goes wrong
-    reference: null
+      On 27 August 2026, FCA said 44% think AI tips are regulated
+    reference: >-
+      FCA consumer research via Attest, 666 UK respondents aged 18 to 40, survey of 24
+      July 2026
     published: 2026-08-27
     effective: null
     deadline: null
     deadline_type: null
     source_url: https://www.fca.org.uk/news/press-releases/young-investors-trust-ai-more-tv-or-celebrities
-    verified: 2026-08-30
+    verified: 2026-11-29
 
     entity_scope:
       - investment_firms
@@ -322,21 +343,24 @@ items:
       reach: 4
 
     rationale: >-
-      Survey of 666 UK respondents aged 18-40 who own or are considering
-      investments, fieldwork 24 July 2026. 80% of less experienced investors
-      have used AI for investment help; 56% trust AI tools, ahead of TV and
-      radio at 47%, press at 46% and influencers at 29%; 67% expect to rely on
-      it more over the next year. The number with a P&L attached is the 32% who
-      expect FSCS or Financial Ombudsman compensation if AI-based advice goes
-      wrong, supported by the 44% who believe the information is regulated at
-      all. It is not, and it will not be compensated - but the belief converts
-      into a complaint, and the complaint arrives at the nearest regulated
-      entity, which is the platform the trade executed on rather than the tool
-      that suggested it. That is a redress and complaints-handling exposure
-      created entirely outside the perimeter. Consumer understanding under the
-      Consumer Duty is the obvious hook; the sharper question is distribution -
-      what suitability and appropriateness testing actually catches when a
-      customer arrives having already decided.
+      FCA research among 18 to 40 year olds who own or would consider investments: four in
+      five less experienced investors have used AI for help with investing; 56 per cent
+      trust AI tools, ahead of TV and radio at 47, press at 46 and social media
+      influencers at 29; and about two-thirds expect to rely on AI more over the next
+      year. 44 per cent mistakenly believe AI-generated financial information is
+      regulated, 38 per cent think it fine to decide solely on AI outputs, and around a
+      third, 32 per cent, wrongly think they would get FSCS or Financial Ombudsman
+      compensation if AI advice went wrong; 73 per cent know AI can be inaccurate and 86
+      per cent understood the need to check sources. The FCA says general purpose AI
+      chatbots are not regulated, while tools set up specifically to provide financial
+      advice would be likely to fall within its remit. Sample of 666 UK respondents
+      surveyed on 24 July 2026 through Attest. The exposure this register draws, which the
+      release does not state, is that a mistaken belief in compensation tends to arrive as
+      a complaint at the nearest regulated firm, such as the platform the trade executed
+      on. Verification on 2026-11-29 replaced a 67 per cent figure with the release's
+      about two-thirds, and corrected a flat statement that AI-generated information is
+      not regulated, since the FCA distinguishes general purpose chatbots from tools set
+      up to give financial advice.
 
     required_action: >-
       Review complaints-handling and root-cause analysis for cases where the
@@ -355,16 +379,16 @@ items:
     regulator_short: EBA
     instrument_type: consultation_paper
     title: >-
-      EBA consults on draft technical standards prescribing what an
-      operational risk management framework must contain, with a EUR 750m
-      proportionality threshold
-    reference: null
+      On 26 August 2026, EBA consulted on op risk framework rules
+    reference: >-
+      Consultation paper on draft RTS on the operational risk management framework,
+      Article 323(2) CRR
     published: 2026-08-26
     effective: null
     deadline: 2026-12-31
     deadline_type: consultation_close
     source_url: https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-draft-technical-standards-institutions-operational-risk-management
-    verified: 2026-08-30
+    verified: 2026-11-29
 
     entity_scope:
       - credit_institutions
@@ -379,22 +403,26 @@ items:
       reach: 5
 
     rationale: >-
-      Draft RTS under Article 323(2) CRR as amended by Regulation (EU)
-      2024/1623, covering governance arrangements, the operational risk
-      management process and the operational risk assessment system - including
-      the roles of the management body, senior management and the independent
-      operational risk management function, and requirements for data, taxonomy,
-      business indicators, reporting, validation and audit. Institutions with a
-      business indicator below EUR 750m get lower-frequency reviews, less
-      granular data and simpler loss thresholds. Operational risk has been
-      governed by principles, so every bank built a different framework and none
-      were comparable; prescribed taxonomy and data requirements make a
-      framework something a supervisor can hold next to a peer's. The
-      proportionality threshold is where the planning sits - an institution near
-      the line needs to know which side it will be on before the standards land.
-      Note the overlap nobody owns: operational risk taxonomy, DORA incident
-      classification and financial crime event data describe the same failures
-      in three vocabularies, maintained in most banks by three teams.
+      Draft RTS under Article 323(2) CRR as amended by Regulation (EU) 2024/1623,
+      specifying the operational risk management framework through three components:
+      governance arrangements, the operational risk management process and the operational
+      risk assessment system. They set the roles of the management body, senior management
+      and the independent operational risk management function, and requirements for
+      operational risk data and taxonomy, the business indicator component, reporting,
+      validation and audit. ICT risk requirements are left to DORA. Institutions with a
+      business indicator below EUR 750 million get lower frequency of reviews and
+      reporting and less granular operational risk data, loss thresholds and taxonomy. The
+      consultation runs four months to 31 December 2026; a virtual hearing was held on 29
+      September 2026. The draft builds on the Basel Committee's Principles for the Sound
+      Management of Operational Risk and supports the move to a single standardised
+      approach based on the business indicator. Prescribed taxonomy and data requirements
+      make one institution's framework comparable with another's, and an institution near
+      the EUR 750 million line needs to know which side it sits on before the standards
+      are final. The overlap between operational risk taxonomy, DORA incident
+      classification and financial crime event data is this register's observation, not
+      the EBA's. Verification on 2026-11-29 removed a statement that every bank built a
+      different, non-comparable framework under principles, which the page does not make,
+      and added that ICT risk is addressed through DORA.
 
     required_action: >-
       Establish which side of the EUR 750m business indicator threshold the
