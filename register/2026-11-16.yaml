@@ -98,7 +98,7 @@ items:
     functions_affected: [financial_crime, compliance, onboarding, legal]
 
     scores:
-      actionability: 4
+      actionability: 5
       reach: 4
 
     rationale: >-
@@ -112,9 +112,11 @@ items:
       counter-terrorism authority is what changes the risk: exposure moves from a
       civil blocking question to material support, and Treasury states that
       significant transactions by foreign financial institutions risk restrictions on
-      US correspondent or payable-through accounts. Actionability is 4 rather than 5
-      because the obligation is immediate but contained to screening and relationship
-      review with no dated implementation step. Reach is 4 rather than 5 because the
+      US correspondent or payable-through accounts. The obligation is immediate but
+      contained to screening and relationship review with no dated implementation
+      step, which was why this record was first scored actionability 4; actionability
+      is 5 under the rule for OFAC designations recorded in rubric.md on 2026-11-29.
+      Reach is 4 rather than 5 because the
       live counterparty exposure is concentrated in the Guatemala, Honduras, Belize
       and Mexico corridors, even though the blocking duty itself binds every US
       person. Continues the thread at 2026-08-23-us-002, whose 20 August action
