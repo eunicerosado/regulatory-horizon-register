@@ -137,14 +137,14 @@ items:
     regulator_short: FinCEN
     instrument_type: rule_proposed
     title: >-
-      On 28 August 2026, FinCEN moved to cut off Banque Misr UAE
+      By 1 October 2026, comment on FinCEN Banque Misr UAE plan
     reference: >-
       FinCEN notice of proposed rulemaking under section 311 of the USA PATRIOT Act,
-      Banque Misr UAE
+      Banque Misr UAE; Federal Register document 2026-17871, published 1 September 2026
     published: 2026-08-28
     effective: null
-    deadline: null
-    deadline_type: null
+    deadline: 2026-10-01
+    deadline_type: consultation_close
     source_url: https://www.fincen.gov/news/news-releases/fincen-proposes-rule-would-revoke-banque-misr-uaes-correspondent-banking-access
     verified: 2026-11-29
 
@@ -181,14 +181,15 @@ items:
       added the special due diligence limb, and removed a statement that the published
       rubric caps a proposal at 3, which rubric.md does not say, and a claim that this was
       the largest US item of the week.
+      The Federal Register, read through its API on 2026-12-08, records the notice as
+      document 2026-17871, published 1 September 2026, with written comments due on or
+      before 1 October 2026, a thirty day period; the deadline is now recorded and the
+      unknown comment period clause is removed from required_action.
 
     required_action: >-
-      Read the notice text directly to establish the comment period and closing
-      date - neither is stated on FinCEN's announcement page and the notice was
-      not in the Federal Register FinCEN listing when checked on 30 August.
-      Identify which correspondents plausibly serve UAE banking relationships;
-      the search is for the corridor, not the name. Confirm any control built
-      now distinguishes Banque Misr UAE from the wider group.
+      Comments closed on 1 October 2026. Identify which correspondents plausibly serve
+      UAE banking relationships; the search is for the corridor, not the name. Confirm
+      any control built now distinguishes Banque Misr UAE from the wider group.
 
     status: open
     supersedes: null
@@ -379,7 +380,7 @@ items:
     regulator_short: EBA
     instrument_type: consultation_paper
     title: >-
-      On 26 August 2026, EBA consulted on op risk framework rules
+      By 31 December 2026, comment on EBA op risk framework rules
     reference: >-
       Consultation paper on draft RTS on the operational risk management framework,
       Article 323(2) CRR
