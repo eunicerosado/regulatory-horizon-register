@@ -35,7 +35,7 @@ items:
     regulator_short: FinCEN
     instrument_type: rule_final
     title: >-
-      On 10 December 2026, no transmittals from or to MEXC Global
+      By 10 December 2026, no transmittals from or to MEXC Global
     reference: >-
       Imposition of Special Measure Prohibiting the Transmittal of Funds Involving
       MEXC Global; Federal Register document 2026-22962, 91 FR 72420, published
@@ -85,6 +85,11 @@ items:
       correspondents. instrument_type is rule_final because taxonomy.md has no value
       for a special measure order against a named institution; it is consistent with
       the proposed special measure at 2026-10-06-us-001, recorded as rule_proposed.
+      Continuity, added 2026-12-08: on 4 December 2026 FinCEN extended the order's
+      effective date by 30 days to 9 January 2027, published in the Federal Register as
+      document 2026-24887 on 8 December 2026 and recorded at 2026-12-07-us-003, which
+      supersedes this record. The 10 December 2026 date above is left as the original
+      order published it.
 
     required_action: >-
       Before 10 December 2026, convert the order into a production payment-blocking
@@ -95,7 +100,7 @@ items:
       1010.100(t), is prohibited from engaging in any transmittal of funds from or
       to MEXC Global, including transfers of CVC.
 
-    status: open
+    status: closed
     supersedes: null
 
   - id: 2026-11-09-us-002
