@@ -16,15 +16,17 @@ items:
     regulator_short: FinCEN
     instrument_type: advisory
     title: >-
-      FinCEN alert puts $12.7bn of suspicious activity on Southeast Asian scam
-      centres and introduces the SAR key term FIN-2026-SCAMCENTERS
-    reference: FIN-2026-Alert005
+      On 3 September 2026, FinCEN alerted on scam centre money
+    reference: >-
+      FIN-2026-Alert005, FinCEN Alert on Money Laundering Activity Associated with
+      Digital Asset Investment Scam Centers, 3 September 2026; Financial Trend Analysis,
+      Digital Asset Investment Scams: 2023-2025; SAR key term FIN-2026-SCAMCENTERS
     published: 2026-09-03
     effective: null
     deadline: null
     deadline_type: null
     source_url: https://www.fincen.gov/news/news-releases/fincen-identifies-nearly-13-billion-linked-suspected-digital-asset-scams
-    verified: 2026-09-07
+    verified: 2026-12-08
 
     entity_scope:
       - credit_institutions
@@ -40,28 +42,35 @@ items:
       reach: 5
 
     rationale: >-
-      Alert and supporting financial trend analysis on laundering tied to
-      digital asset investment scam centres run largely from Southeast Asia:
-      approximately $12.7bn in suspicious activity across 33,904 BSA reports
-      filed between 8 September 2023 and 31 December 2025, with victims in all
-      50 states and US territories. Three red-flag sets - victim payments,
-      guarantee marketplaces, and laundering techniques. Institutions are asked
-      to reference FIN-2026-SCAMCENTERS in SAR field 2 and the narrative, and to
-      select Fraud-Other in field 34(z) with the description "Scam Centers." The
-      filing mechanics are the easy part. Guarantee marketplaces - escrow
-      services through which scam operators buy laundering, data and
-      infrastructure from each other - describe a supply chain rather than a
-      typology, so the entity monitoring flags is often several steps from the
-      fraud. Six days later OFAC designated the largest of them, Xinbi
-      Guarantee (2026-09-14-us-003). Once a key term exists, the volume and
-      quality of filings against it becomes something a supervisor can measure.
+      FinCEN published an alert and a financial trend analysis on digital asset
+      investment scams run by overseas scam centres, which the release says are largely
+      perpetrated by transnational criminal organisations based in Southeast Asia. The
+      analysis covers 33,904 BSA reports filed between 8 September 2023 and 31 December
+      2025, totalling approximately $12.7bn in activity tied to suspected scams, with
+      targets of all ages across all 50 states and several US territories. The alert
+      sets out three sets of red flags: victim payments to scam centres, guarantee
+      marketplaces, and laundering techniques. It describes guarantee marketplaces as
+      holding a buyer's payment in escrow until delivery of the agreed good or service
+      is confirmed, and the release describes them as markets where scam operators buy
+      account creation, phishing and laundering services. Institutions are asked to put
+      FIN-2026-SCAMCENTERS in SAR field 2 and the narrative, select Fraud-Other in field
+      34(z) with the text Scam Centers, select fields 36 and 38 where applicable, and on
+      a related Form 8300 tick box 1b and put the key term in the comments. The filing
+      mechanics are the easy part. A guarantee marketplace is a supply chain rather than
+      a typology, so the entity a monitoring system flags is often several steps from
+      the fraud. Six days later OFAC designated one such marketplace, Xinbi Guarantee
+      (2026-09-14-us-003). Verification on 2026-12-08 read the release and the alert: it
+      corrected all 50 states and US territories to several territories, replaced a
+      description of Xinbi as the largest marketplace, which neither source states, and
+      added the field 36 and 38 and Form 8300 instructions, which the record had left
+      out.
 
     required_action: >-
-      Add the key term and field 34(z) instruction to SAR procedures and case
-      management. Map the three red-flag sets to existing scenarios and record
-      where none applies. Confirm fraud and AML teams reconcile scam cases, so
-      that a quarter with no filings under the key term reflects no exposure
-      rather than two teams not talking.
+      Add the key term and the field 2, 34(z), 36 and 38 instructions to SAR procedures
+      and case management, and the Form 8300 instruction where the firm files that form.
+      Map the three red-flag sets to existing scenarios and record where none applies.
+      Confirm fraud and AML teams reconcile scam cases, so that a quarter with no
+      filings under the key term reflects no exposure rather than two teams not talking.
 
     status: open
     supersedes: null
@@ -72,15 +81,18 @@ items:
     regulator_short: FinCEN
     instrument_type: rule_final
     title: >-
-      FinCEN reissues the southwest border geographic targeting order, cutting
-      the MSB cash reporting threshold to $1,000 in eight counties
-    reference: Geographic Targeting Order, Federal Register doc. 2026-18194
+      By 1 March 2027, border MSBs report cash from $1,000
+    reference: >-
+      Geographic Targeting Order Imposing Recordkeeping and Reporting Requirements on
+      Certain Money Services Businesses Along the Southwest Border; Federal Register
+      document 2026-18194, 91 FR 56776, published 4 September 2026; CTR field 45 entry
+      MSB0926GTO
     published: 2026-09-02
-    effective: 2026-09-04
-    deadline: 2027-03-03
+    effective: 2026-09-03
+    deadline: 2027-03-01
     deadline_type: expiry
     source_url: https://www.fincen.gov/news/news-releases/fincen-reissues-order-requiring-transparency-msbs-along-southwest-border
-    verified: 2026-09-07
+    verified: 2026-12-08
 
     entity_scope:
       - money_service_businesses
@@ -95,25 +107,33 @@ items:
       reach: 2
 
     rationale: >-
-      A geographic targeting order rather than a rule - recorded as rule_final
-      because it is a binding obligation with dates, which is what the label
-      needs to convey here. Certain MSBs must file Currency Transaction Reports
-      for cash transactions between $1,000 and $10,000 in specified ZIP codes of
-      Bernalillo, Dona Ana and San Juan counties, New Mexico, and Cameron, El
-      Paso, Hidalgo, Maverick and Webb counties, Texas. It runs for 180 days
-      after Federal Register publication on 4 September 2026; the expiry
-      recorded here is computed from that, not stated by FinCEN. The load falls
-      hardest on the smallest firms - agents filing at a tenth of the usual
-      threshold, often manually. The read-across for banks is the useful part:
-      an MSB customer operating in these counties whose CTR volume does not
-      rise this quarter is either not complying or not disclosing where it
-      operates, which makes the order a free control test.
+      A geographic targeting order rather than a rule, recorded as rule_final because it
+      is a binding obligation with dates, which is what the label needs to convey here.
+      The order, read in the Federal Register, requires money services businesses
+      located in listed ZIP codes of Cameron, El Paso, Hidalgo, Maverick and Webb
+      counties, Texas, and Bernalillo, Dona Ana and San Juan counties, New Mexico, to
+      file a Currency Transaction Report within 30 days for each currency transaction of
+      $1,000 or more but not more than $10,000, to verify identity before concluding it,
+      and to enter MSB0926GTO in field 45. The order states its own period: effective 3
+      September 2026 and ending on 1 March 2027, with a compliance date of 3 October
+      2026 for businesses that were not covered by the March 2026 order. MSBs that the
+      government is enjoined by court order from applying the March 2025 order to are
+      excluded while the injunction stands, which the order notes applies to certain
+      Texas MSBs. The load falls hardest on the smallest firms, agents filing at a tenth
+      of the usual threshold. The read-across for banks is the useful part: an MSB
+      customer operating in these ZIP codes whose CTR volume does not rise is either not
+      complying, enjoined, or not disclosing where it operates, so the order is a free
+      control test. Verification on 2026-12-08 corrected the effective date from 4 to 3
+      September 2026 and the expiry from a computed 3 March 2027 to the 1 March 2027 the
+      order states, and added the compliance date, the Texas injunction carve-out and
+      the field 45 entry.
 
     required_action: >-
-      MSBs in the named ZIP codes: confirm reporting at the $1,000 threshold is
-      live, including at agent locations. Banks with MSB customers: identify
-      which operate in the covered counties and add an expected rise in CTR
-      volume to this quarter's reviews.
+      MSBs in the listed ZIP codes: confirm reporting at the $1,000 threshold is live,
+      including at agent locations, with MSB0926GTO in field 45, and record whether any
+      injunction exclusion is relied on. Banks with MSB customers: identify which
+      operate in the covered ZIP codes and add an expected rise in CTR volume to
+      reviews.
 
     status: open
     supersedes: null
@@ -124,15 +144,16 @@ items:
     regulator_short: FTC
     instrument_type: enforcement
     title: >-
-      FTC settlement makes Nuvei pay $4.85m and names load balancing across
-      merchant accounts as evasion of fraud monitoring
-    reference: null
+      On 4 September 2026, FTC settled with Nuvei for $4.85m
+    reference: >-
+      FTC v. Nuvei Corporation et al., complaint and stipulated order filed in the US
+      District Court for the District of Arizona
     published: 2026-09-04
     effective: null
     deadline: null
     deadline_type: null
     source_url: https://www.ftc.gov/news-events/news/press-releases/2026/09/payment-processor-nuvei-must-implement-robust-merchant-screening-practices-pay-485-million-settle
-    verified: 2026-09-07
+    verified: 2026-12-08
 
     entity_scope:
       - payment_service_providers
@@ -147,22 +168,30 @@ items:
       reach: 4
 
     rationale: >-
-      Settlement with Nuvei Corporation and four affiliates on a 2-0 Commission
-      vote. The FTC alleged Nuvei knowingly opened and kept processing accounts
-      for deceptive merchants, including over $30m processed between 2017 and
-      2023 for Reimage, an offshore tech-support scam, charged under the FTC Act
-      and the Telemarketing Sales Rule. Nuvei pays $4.85m and is banned from
-      processing tech-support sales made by telemarketing or pop-up; must run
-      enhanced screening of existing clients whose chargeback rates exceed set
-      limits and monitor high-risk categories such as outbound telemarketing;
-      and must not use tactics to evade bank or card-network fraud monitoring,
-      "including load balancing." Naming load balancing reframes a long-open
-      commercial practice as evasion of a control. If chargeback ratios are
-      managed rather than measured, every downstream control that consumes them
-      - merchant risk scoring, review triggers, sponsor bank oversight - runs
-      on a shaped number. Four days later the FTC moved against Humboldt
-      Merchant Services on the same pattern (2026-09-14-us-004); two actions in
-      one week is a direction, not an incident.
+      Settlement with Nuvei Corporation and four subsidiaries on a 2-0 Commission vote,
+      filed as a complaint and stipulated order in the District of Arizona. The FTC
+      alleges Nuvei opened and maintained processing accounts for merchants it knew or
+      should have known were engaged in deception, including more than $30m processed
+      for Reimage, an offshore tech support scam, between 2017 and 2023, and through its
+      US subsidiary accounts for merchants making false earnings claims, merchants
+      impersonating tax authorities and merchants other processors had terminated for
+      excessive chargebacks or fraud. These are allegations; the release notes the case
+      will be decided by the court. Under the proposed order Nuvei pays $4.85m for
+      consumer redress; is banned from providing payment services to sellers of tech
+      support by telemarketing or by security or performance pop-ups; is prohibited from
+      false or misleading statements to obtain merchant accounts and from any tactic to
+      avoid bank or card network fraud and risk monitoring, including load balancing;
+      and must screen and monitor existing and prospective clients, including outbound
+      telemarketing merchants, with enhanced investigation of any existing client whose
+      chargeback rates exceed the order's limits. Naming load balancing reframes a
+      long-open commercial practice as evasion of a control. If chargeback ratios are
+      managed rather than measured, every downstream control that consumes them, from
+      merchant risk scoring to sponsor bank oversight, runs on a shaped number. Four
+      days later the FTC announced Humboldt Merchant Services on a similar pattern
+      (2026-09-14-us-004). Verification on 2026-12-08 replaced knowingly with the
+      release's knew or should have known, recorded the conduct as alleged, and added
+      the false statements prohibition and the other merchant types the record had left
+      out.
 
     required_action: >-
       Establish whether any merchant's volume is split across multiple MIDs
@@ -180,16 +209,17 @@ items:
     regulator_short: FinCEN
     instrument_type: supervisory_statement
     title: >-
-      FinCEN and the federal banking agencies state that SAR confidentiality
-      does not stop banks warning customers about suspected fraud or explaining
-      account closures
-    reference: null
+      On 2 September 2026, agencies clarified SAR confidentiality
+    reference: >-
+      Joint Statement on Suspicious Activity Report Confidentiality Considerations
+      Regarding Communications with Customers, FinCEN, Federal Reserve, FDIC, NCUA and
+      OCC
     published: 2026-09-02
     effective: null
     deadline: null
     deadline_type: null
     source_url: https://www.fincen.gov/news/news-releases/fincen-agencies-issue-joint-statement-suspicious-activity-report-confidentiality
-    verified: 2026-09-07
+    verified: 2026-12-08
 
     entity_scope:
       - credit_institutions
@@ -203,20 +233,21 @@ items:
       reach: 4
 
     rationale: >-
-      Joint statement by FinCEN, the FRB, FDIC, NCUA and OCC that SAR
-      confidentiality requirements "do not preclude banks from communicating
-      with their customers regarding potentially fraudulent transactions and
-      other suspicious activity or account closures." The agencies state it
-      "does not alter existing Bank Secrecy Act (BSA) legal or regulatory
-      requirements or establish new supervisory expectations" - hence
-      actionability 2. Nothing changed legally, and that is the point: "we
-      can't tell you, it's a SAR" has served as a catch-all script in contact
-      centres and closure letters, and regulators have now removed that cover
-      in writing, turning an ambiguity into a training and conduct question.
-      The second-order effect is on scam victims - a bank that could have said
-      "this transfer looks like a scam" and said nothing has a weaker position
-      with a supervisor and in any redress forum. Expect the statement to be
-      cited back at firms more often than by them.
+      Joint statement by FinCEN, the Federal Reserve, FDIC, NCUA and OCC clarifying that
+      SAR confidentiality requirements do not preclude banks from communicating with
+      their customers regarding potentially fraudulent transactions and other suspicious
+      activity or account closures. The release states that the statement does not alter
+      existing BSA legal or regulatory requirements or establish new supervisory
+      expectations, hence actionability 2. Nothing changed legally, and that is the
+      point. A refusal framed as we cannot tell you, it is confidential is commonly used
+      in contact centres and closure letters, and the agencies have now said in writing
+      that confidentiality does not require it, which turns an ambiguity into a training
+      and conduct question. The likely second-order effect is on scam victims: a bank
+      that could have warned a customer and said nothing has a weaker position with a
+      supervisor and in any redress forum. Verification on 2026-12-08 read the release,
+      which matches the record; the statement itself was not re-read, and the
+      description of how firms use confidentiality as a script is the register's
+      assessment rather than something the release says.
 
     required_action: >-
       Review fraud call scripts and account-closure templates for refusals
@@ -233,15 +264,17 @@ items:
     regulator_short: OFSI
     instrument_type: enforcement
     title: >-
-      OFSI imposes a £4.73m penalty on Citibank's London branch for making
-      funds available for the benefit of a designated person, under two regimes
-    reference: s.146 Policing and Crime Act 2017
+      On 2 September 2026, OFSI fined Citibank London £4.73m
+    reference: >-
+      Penalty for breach of financial sanctions, CBNA London, public penalty notice;
+      s.146 Policing and Crime Act 2017; Russia (Sanctions) (EU Exit) Regulations 2019
+      regs 11 and 12; Global Anti-Corruption Sanctions Regulations 2021 reg 13
     published: 2026-09-02
     effective: null
     deadline: null
     deadline_type: null
     source_url: https://www.gov.uk/government/publications/imposition-of-monetary-penalty-citibank-na-london-branch
-    verified: 2026-09-07
+    verified: 2026-12-08
 
     entity_scope:
       - credit_institutions
@@ -255,27 +288,43 @@ items:
       reach: 4
 
     rationale: >-
-      Penalty of £4,732,830.58 imposed on 11 August 2026 and published 2
-      September. OFSI's enforcement collection records the breach as "making
-      funds available for the benefit of a designated person" under the Russia
-      (Sanctions) (EU Exit) Regulations 2019 and the Global Anti-Corruption
-      Sanctions Regulations 2021. The penalty notice itself could not be read
-      when this record was compiled, so transaction values, conduct dates,
-      voluntary disclosure and any discount are not asserted here. Against
-      OFSI's other published 2026 penalties - £1,000,920.59, £390,000,
-      £165,000 and £160,000 - this is a step change. Two details carry the
-      lesson. "For the benefit of" is a wider hook than "to", reaching indirect
-      benefit through structures, which is closer to ownership and control
-      analysis than to name screening. And pairing Russia with Global
-      Anti-Corruption in one action suggests the thematic regimes that were not
-      resourced after 2022 are where findings now come from.
+      OFSI imposed a penalty of £4,732,830.58 on Citibank, N.A., London Branch on 11
+      August 2026, published 2 September, in a settled case. The public penalty notice,
+      read this time, covers 970 payments totalling £19,720,127.43 across ten groups of
+      breaches: dealing with frozen funds under regulation 11 and making funds available
+      under regulation 12 of the Russia regulations, and making funds available for the
+      benefit of a designated person under regulation 13 of the Global Anti-Corruption
+      regulations. Most groups concern accounts and payments of entities owned or
+      controlled by designated persons, including entities owned by PJSC Sovcomflot,
+      payments involving designated Russian banks acting as correspondents or
+      beneficiary banks, and internal charges on frozen accounts, almost all in 2022;
+      the Global Anti-Corruption group is ten correspondent payments in 2025 worth about
+      £300,000. One case, an interest payment as principal paying agent, OFSI treated as
+      making funds available indirectly. OFSI rated the case at its most serious level,
+      found no intent but said the bank should have known or suspected its conduct would
+      breach sanctions, set the baseline at £7,888,050.97, 80 percent of the
+      £9,860,063.72 statutory maximum, and applied a 20 percent discount for voluntary
+      disclosure and co-operation and a further 20 percent for settlement. Most groups
+      were voluntarily disclosed; the Sovcomflot group and the interest payment were
+      not, and some disclosures were late or incomplete. The lessons OFSI lists are
+      mechanical: screening calibration and internal list matching, re-screening the
+      payment chain when correspondents are added automatically, manual alert backlogs
+      after the May 2022 ownership guidance change, checking that a general licence
+      actually applies, reporting frozen assets promptly and disclosing fully.
+      Verification on 2026-12-08 read the penalty notice for the first time. It
+      corrected the breach description, which had put both regimes under for the benefit
+      of; removed a reading that the case turned on indirect benefit through structures,
+      since most groups are ownership and control cases; removed the claim that thematic
+      regimes are where findings now come from, which the notice does not support; and
+      removed a comparison with other 2026 penalties that was not re-read.
 
     required_action: >-
-      Read the penalty notice before briefing a board; this record is built
-      from the publication and collection pages only. Test whether screening
-      can detect indirect benefit to a designated person, not only a name in a
-      payment field. Check the resourcing and tuning given to the smaller
-      thematic regimes against the Russia programme.
+      Test screening calibration against list naming variants and confirm correspondent
+      bank lists added automatically are screened, with the full payment chain
+      re-screened. Check that alert backlogs cannot leave newly in-scope owned or
+      controlled accounts unrestricted. Before relying on a general licence, record why
+      it applies. Confirm frozen asset reporting and voluntary disclosures are prompt
+      and complete.
 
     status: open
     supersedes: null
