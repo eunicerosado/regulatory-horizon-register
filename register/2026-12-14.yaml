@@ -1,0 +1,793 @@
+window:
+  start: 2026-12-08
+  end: 2026-12-14
+  coverage: full
+  note: >-
+    Sixteen records: seven US, six UK, three EU. Two of them are dated outside the window 8 to
+    14 December 2026. eu-001, the Commission high-risk third country list of 7 December 2026,
+    reached no earlier edition: the 7 December edition recorded that nothing it read carried a
+    date of 5, 6 or 7 December. us-007 is FinCEN order FIN-2026-R002 of 24 November 2026,
+    recorded here under the exception in SWEEP.md for a dated obligation falling in the next 60
+    days, because its 30 December 2026 deadline reached no register file: it falls in the 24 to
+    30 November window, which has no file, and SWEEP.md does not allow a past week to be edited
+    to add it. Sources that could not be read, so their absence is
+    not silence: the AMLA news listing and homepage, which returned a stored copy whose newest
+    item is 3 December; the Payment Systems Regulator news listing, refused for want of an
+    answered permission request; the Council of the EU press listing and the individual High
+    Representative statement of 9 December, which returned a client error; the Europol newsroom,
+    JavaScript-rendered; the Federal Register, unusable from a scheduled run; and the EBA
+    Opinion PDF behind eu-003. Two FATF items read this run have no record. The FATF mutual
+    evaluation of the United States, 1 December 2026, is left out because FATF is not a
+    regulator_short value in taxonomy.md. The FATF Key Principles on the risk-based approach,
+    7 December 2026, at fatf-gafi.org/en/news/strategic-dialogue-2026.html, assess no
+    jurisdiction and the schema offers only EU, UK and US. Both wait on a decision about global
+    standard-setters. The FinCEN
+    guidance and the interagency enforcement statement of 10 December are split into us-001 and
+    us-002 because they carry different instrument types and only one has an expiry.
+
+items:
+  - id: 2026-12-14-us-001
+    jurisdiction: US
+    regulator: Financial Crimes Enforcement Network
+    regulator_short: FinCEN
+    instrument_type: guidelines
+    title: >-
+      On 10 December 2026, FinCEN replaced its marijuana guidance
+    reference: FIN-2026-G001, Guidance Clarifying BSA Obligations with Respect to Businesses Associated with Marijuana-Related Activities
+    published: 2026-12-10
+    effective: null
+    deadline: null
+    deadline_type: null
+    source_url: https://www.fincen.gov/sites/default/files/100/FinCEN-Guidance-FIN-2026-G001.pdf
+    verified: 2026-12-14
+
+    entity_scope: [credit_institutions, money_service_businesses, payment_service_providers]
+    functions_affected: [compliance, financial_crime, operations, onboarding]
+
+    scores:
+      actionability: 4
+      reach: 4
+
+    rationale: >-
+      FIN-2026-G001 supersedes and replaces FIN-2014-G001, the 2014 guidance on Bank Secrecy Act
+      expectations for marijuana-related businesses. Its operative rule is that a financial
+      institution is not required to file a SAR solely because a customer engages in
+      marijuana-related activity, with the filing duty attaching where the activity is prohibited
+      under both federal and state law and the ordinary regulatory tests are met. Customer due
+      diligence obligations are unchanged: institutions must still understand the nature and
+      purpose of the relationship and build a risk profile, and a customer that merely supplies
+      goods or services to a marijuana-related business need not itself be treated as one. The
+      guidance states that it neither alters existing BSA requirements nor establishes supervisory
+      expectations, which is in the preamble rather than in an operative definition. Scored 4 on
+      actionability rather than 5 because no dated obligation is created, and 4 on reach because
+      the affected population is every BSA-covered institution with marijuana exposure rather
+      than the whole sector. The second-order risk is the inverse of 2014: a firm that files
+      fewer SARs without amending its written programme has deviated from its own policy, which
+      is exactly the condition the companion enforcement statement at 2026-12-14-us-002 requires
+      it to satisfy. instrument_type is guidelines: FIN-2026-G001 is issued as guidance, which is
+      the guidelines row of taxonomy.md, while advisory is the row for FinCEN Advisories and is
+      used in the register for FinCEN alerts. The supersession of FIN-2014-G001 is recorded here
+      rather than in supersedes because the 2014 guidance has no record in the register.
+
+    required_action: >-
+      Rewrite the SAR decisioning procedure to state what replaces the marijuana limited,
+      priority and termination categories, retrain the filing team, and record the date and
+      reasoning of the change in the programme document.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-14-us-002
+    jurisdiction: US
+    regulator: Financial Crimes Enforcement Network, Federal Reserve Board, Federal Deposit Insurance Corporation, National Credit Union Administration and Office of the Comptroller of the Currency
+    regulator_short: FinCEN
+    instrument_type: supervisory_statement
+    title: >-
+      By 10 December 2029, FinCEN marijuana forbearance expires
+    reference: Statement of Enforcement Policy Related to Schedule III Marijuana-Related Businesses
+    published: 2026-12-10
+    effective: 2026-12-10
+    deadline: 2029-12-10
+    deadline_type: expiry
+    source_url: https://www.fincen.gov/sites/default/files/100/Statement-of-Enforcement-FinCEN.pdf
+    verified: 2026-12-14
+
+    entity_scope: [credit_institutions, payment_service_providers, money_service_businesses]
+    functions_affected: [compliance, financial_crime, risk, board]
+
+    scores:
+      actionability: 3
+      reach: 4
+
+    rationale: >-
+      FinCEN, with the Federal Reserve, the FDIC, the NCUA and the OCC, commits not to take
+      supervisory action, including citing a violation, and not to bring civil enforcement
+      against a covered institution solely for providing services to an entity with an
+      appropriate DEA registration for FDA-approved marijuana-containing drugs or for
+      state-licensed medical marijuana, or for processing or receiving bona fide service fees
+      from such a business. The commitment runs three years from publication. It is conditional:
+      an institution may rely on it only if it is currently in compliance with an applicable BSA
+      compliance programme requirement and continues making reasonable efforts to comply,
+      including filing SARs under the companion guidance and conducting appropriate customer due
+      diligence, and has had no final enforcement action from FinCEN or its primary federal
+      regulator in the prior 24 months involving BSA violations. It removes no other legal
+      obligation and does not affect criminal investigations or the actions of other agencies.
+      The statement does not say whether it is binding or an exercise of enforcement discretion.
+      Scored 3 on actionability because firms are expected to evidence a position rather than
+      change a system, following the practice set at 2026-11-02-uk-002. Continues the thread at
+      2026-12-14-us-001. functions_affected includes board because relying on the statement is a
+      decision about the firm's risk appetite for a federally controlled substance.
+      regulator_short is FinCEN with the other four agencies in regulator, following the joint
+      SAR confidentiality statement at 2026-09-07-us-004, which recorded the same five agencies
+      the same way. The NCUA has no regulator_short value in taxonomy.md.
+
+    required_action: >-
+      Before relying on the statement, confirm in writing that the 24-month clean-enforcement
+      condition is met and that the BSA programme obligation is currently satisfied, and diarise
+      10 December 2029.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-14-us-003
+    jurisdiction: US
+    regulator: Securities and Exchange Commission
+    regulator_short: SEC
+    instrument_type: rule_proposed
+    title: >-
+      On 10 December 2026, SEC proposed off-channel safe harbour
+    reference: Press release 2026-127, File No. 34-107098, proposed amendments to the investment adviser recordkeeping rule and off-channel communications
+    published: 2026-12-10
+    effective: null
+    deadline: null
+    deadline_type: null
+    source_url: https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel
+    verified: 2026-12-14
+
+    entity_scope: [investment_firms, fund_managers]
+    functions_affected: [compliance, legal, technology, data]
+
+    scores:
+      actionability: 2
+      reach: 4
+
+    rationale: >-
+      The proposal would narrow the scope of written communications an investment adviser must
+      make and keep, allow the obligation to be met by assembling data into a usable format and
+      producing it promptly on request, streamline the electronic storage provision, and state
+      expressly that recordkeeping may be outsourced to third-party service providers. It would
+      also add a targeted safe harbour for communications by covered personnel on platforms a
+      related registrant has not approved, available to investment advisers, broker-dealers,
+      security-based swap entities, municipal advisors and nationally recognised statistical
+      rating organisations that adopt and implement policies reasonably designed to detect and
+      prevent such communications and meet the proposal's other conditions. Scored 2 on
+      actionability as a proposal not in force, the practice set at 2026-10-06-us-001 and not a
+      rule stated in rubric.md. The consequence worth recording is evidential rather than legal:
+      a safe harbour conditioned on implemented detective controls shifts the test from outcome
+      to control design, so a firm relying on it must produce testing, metrics and escalation
+      records rather than attestations. deadline is null because the release states only that
+      comments are due 60 days after Federal Register publication and gives no date; the
+      publication date could not be read from a scheduled run.
+
+    required_action: >-
+      Read the proposing release for the conditions attached to the safe harbour, and assess
+      whether current off-channel monitoring produces evidence of detection rather than evidence
+      of training.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-14-us-004
+    jurisdiction: US
+    regulator: Securities and Exchange Commission
+    regulator_short: SEC
+    instrument_type: rule_proposed
+    title: >-
+      On 8 December 2026, SEC proposed crypto net capital rules
+    reference: Press release 2026-126, proposed amendments to broker-dealer financial responsibility requirements for crypto assets
+    published: 2026-12-08
+    effective: null
+    deadline: null
+    deadline_type: null
+    source_url: https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets
+    verified: 2026-12-14
+
+    entity_scope: [investment_firms, crypto_asset_service_providers]
+    functions_affected: [compliance, finance, operations, technology]
+
+    scores:
+      actionability: 2
+      reach: 3
+
+    rationale: >-
+      The proposal would apply the broker-dealer financial responsibility framework to tokenised
+      securities and non-security crypto assets, clarify how broker-dealers custody customers'
+      tokenised securities, create a new customer protection rule for customers' non-security
+      crypto assets and related funds, and add net capital haircut requirements for payment
+      stablecoins, tokenised securities and non-security crypto assets. The net capital,
+      customer protection, books and records, reporting, notification and securities count rules
+      and related forms would be amended. Scored 2 on actionability as a proposal not in force,
+      per the practice at 2026-10-06-us-001, and 3 on reach because the population is the subset
+      of broker-dealers with crypto activity rather than all investment firms. deadline is null:
+      the release states 60 days after Federal Register publication and no date is readable.
+
+    required_action: >-
+      Broker-dealers with crypto or tokenised securities activity should model the proposed
+      haircuts against current net capital and identify which custody arrangements would fail
+      the proposed customer protection rule.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-14-us-005
+    jurisdiction: US
+    regulator: Office of Foreign Assets Control
+    regulator_short: OFAC
+    instrument_type: sanctions_action
+    title: >-
+      On 8 December 2026, OFAC listed 35 in an Iran oil network
+    reference: OFAC Recent Actions 12/08/2026, Operation Economic Outcast Targets Major Oil Network
+    published: 2026-12-08
+    effective: 2026-12-08
+    deadline: null
+    deadline_type: null
+    source_url: https://ofac.treasury.gov/recent-actions/20261208
+    verified: 2026-12-14
+
+    entity_scope: [all_regulated_firms]
+    functions_affected: [compliance, financial_crime, operations]
+
+    scores:
+      actionability: 5
+      reach: 4
+
+    rationale: >-
+      Thirty-five additions to the SDN List, comprising 11 individuals, 22 entities and 2
+      vessels, across SDGT under E.O. 13224 as amended by E.O. 13886, IRAN-EO13902, IFSR and, in
+      the case of Lakan Prison in Rasht, CAATSA-Iran. The network is oil shipping and chartering,
+      with Greek, Ukrainian, Moldovan, Russian and UAE-registered entities among the additions.
+      Three deletion entries cover two entities, one Russia-related under E.O. 14024 and one
+      counter-narcotics entity listed under two name variants. OFAC states there were no
+      unrelated administrative list changes. Actionability 5 per the OFAC designation rule
+      recorded in rubric.md: the blocking obligation is binding and immediate whatever the
+      practical effect on any one firm. Reach 4 rather than 5 because the direct exposure sits
+      with shipping, trade finance and commodity payment flows, although screening obligations
+      are universal. The counting is OFAC's own: the two vessels are listed separately from the
+      entities that own them.
+
+    required_action: >-
+      Screen against the updated SDN List, review trade finance and vessel exposure for the
+      named chartering and ship management entities, and check historic payments involving the
+      listed UAE and Greek entities.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-14-us-006
+    jurisdiction: US
+    regulator: Office of Foreign Assets Control
+    regulator_short: OFAC
+    instrument_type: sanctions_action
+    title: >-
+      By 22 January 2027, OFAC GL 5BB opens PDVSA 2020 bond deals
+    reference: OFAC Recent Actions 12/10/2026, Venezuela-related General License 5BB and amended FAQ 595
+    published: 2026-12-10
+    effective: 2027-01-22
+    deadline: 2027-01-22
+    deadline_type: application_date
+    source_url: https://ofac.treasury.gov/recent-actions/20261210
+    verified: 2026-12-14
+
+    entity_scope: [all_regulated_firms]
+    functions_affected: [compliance, financial_crime, operations]
+
+    scores:
+      actionability: 5
+      reach: 3
+
+    rationale: >-
+      Two SDGT additions under E.O. 13224 as amended by E.O. 13886 section 1(b), both linked to
+      Al-Qa'ida in the Arabian Peninsula, and one designation update to an existing ISIS-linked
+      entry correcting a date of birth and replacing a Ugandan passport with a national ID
+      number. Issued alongside Venezuela-related General License 5BB, authorising certain
+      transactions relating to Petroleos de Venezuela's 2020 8.5 per cent bond on or after 22
+      January 2027, and amended FAQ 595, whose content is not stated on the page. Actionability
+      5 per the OFAC designation rule in rubric.md. Reach 3 because the bond authorisation
+      touches a defined holder population and the designation update is maintenance of an
+      existing entry. The designations bind from 10 December 2026. The 22 January 2027 date is
+      the opening of an authorisation rather than an obligation, so it is recorded in both
+      effective and deadline under the convention Eunice settled on 10 November 2026 for a
+      forward-dated date, with deadline_type application_date, the day the general licence
+      applies, as at 2026-12-07-eu-002. Recording it in effective alone would have given it a
+      calendar row labelled compliance date and no due marker on the landing page. The title
+      leads with the dated element; the two designations are recorded here in the rationale.
+
+    required_action: >-
+      Update screening for the two additions and the amended entry, and read General License
+      5BB and FAQ 595 before processing any PDVSA 2020 bond transaction on or after 22 January
+      2027.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-14-us-007
+    jurisdiction: US
+    regulator: Financial Crimes Enforcement Network
+    regulator_short: FinCEN
+    instrument_type: rule_final
+    title: >-
+      By 30 December 2026, file reports FinCEN order deferred
+    reference: >-
+      Order FIN-2026-R002, Temporary, limited exceptive relief for certain Bank Secrecy Act and
+      Corporate Transparency Act submissions, issued under 31 U.S.C. 5318(a)(7) and 31 C.F.R.
+      1010.970
+    published: 2026-11-24
+    effective: 2026-11-24
+    deadline: 2026-12-30
+    deadline_type: reporting_date
+    source_url: https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf
+    verified: 2026-12-14
+
+    entity_scope: [credit_institutions, money_service_businesses, all_regulated_firms]
+    functions_affected: [compliance, financial_crime, operations]
+
+    scores:
+      actionability: 5
+      reach: 3
+
+    rationale: >-
+      FinCEN granted temporary, limited exceptive relief in response to a service disruption that
+      it says is hindering filers' ability to meet reporting obligations. Submissions otherwise
+      due between 18 November 2026 and 29 December 2026 must instead be filed no later than 30
+      December 2026. Two groups are covered. Financial institutions that, as of 18 November 2026,
+      used Secure Data Transfer Mode (SDTM) to submit reports required under the Bank Secrecy Act
+      and its implementing regulations in chapter X of Title 31 of the Code of Federal
+      Regulations are relieved of the requirement to file those reports during the period.
+      Reporting companies required to file a Beneficial Ownership Information Report, and
+      individuals required to update a FinCEN Identifier under 31 C.F.R. 1010.380, are relieved
+      of reports and updates due in the same period. Financial institutions must still comply
+      with all other AML/CFT requirements, including ongoing monitoring to identify suspicious
+      transactions, and the order points filers needing to expedite suspicious activity
+      information to law enforcement to the Financial Institutions Hotline, which it says the
+      disruption does not affect. The order states that FinCEN may modify or extend it at its
+      discretion. Actionability 5 because filing is binding with a dated deadline. Reach 3 as a
+      sub-population defined by filing method, SDTM batch filers, rather than all BSA filers;
+      the reporting company limb reaches beyond regulated firms, which is why all_regulated_firms
+      sits in entity_scope with the perimeter explained here. instrument_type is rule_final as
+      the least-wrong value for a FinCEN order, as at 2026-12-07-us-003; the taxonomy has no
+      value for an exceptive relief order. deadline_type is reporting_date because most of what
+      falls due is periodic BSA reporting. The second-order point is the cliff: every report
+      deferred across six weeks falls due on a single day, and the relief does not cover a
+      report originally due outside the 18 November to 29 December window. This record was
+      first delivered on 8 December as an addition to the 7 December file and never reached the
+      register; it is written here from the order itself.
+
+    required_action: >-
+      Confirm whether the institution used SDTM as of 18 November 2026, list every report and
+      update originally due between 18 November and 29 December 2026, and file all of them by
+      30 December 2026. Check FinCEN for any modification or extension of the order before
+      relying on the date.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-14-uk-001
+    jurisdiction: UK
+    regulator: Office of Financial Sanctions Implementation
+    regulator_short: OFSI
+    instrument_type: enforcement
+    title: >-
+      On 8 December 2026, OFSI fined a school over sanctioned fees
+    reference: Imposition of Monetary Penalty, Russell School Trust, section 146 Policing and Crime Act 2017
+    published: 2026-12-08
+    effective: null
+    deadline: null
+    deadline_type: null
+    source_url: https://www.gov.uk/government/publications/imposition-of-monetary-penalty-russell-school-trust
+    verified: 2026-12-14
+
+    entity_scope: [all_regulated_firms]
+    functions_affected: [compliance, financial_crime, operations, board]
+
+    scores:
+      actionability: 3
+      reach: 5
+
+    rationale: >-
+      OFSI imposed a penalty of 140,000 pounds on Russell School Trust, trading as Royal Russell
+      School, on 17 November 2026 on settlement, published 8 December 2026. The trust accepted
+      ten fee and deposit payments totalling 192,039.87 pounds from the family of a designated
+      person between June 2020 and April 2024, breaching regulation 5 of the Ukraine (European
+      Union Financial Sanctions) (No. 2) Regulations 2014 once and regulation 13 of the Russia
+      (Sanctions) (EU Exit) Regulations 2019 nine times. The trust's bank alerted it in April
+      2020 and OFSI gave general guidance; it continued accepting payments and entered two
+      further contracts with the designated person in April 2022. OFSI assessed the case as
+      Medium severity with aggravating conduct at Level 3, found no material mitigating factors,
+      set a baseline of 200,000 pounds against a statutory maximum of 1,000,000 partly reflecting
+      charitable status, applied a 10 per cent voluntary disclosure and cooperation discount
+      rather than the 30 per cent maximum because the report of 2 July 2024 came after the bank
+      and law enforcement had begun investigating and was poor in quality and inconsistent with
+      later evidence, and applied a 20 per cent settlement discount. As a condition of settlement
+      the trust waived ministerial review and its right to appeal to the Upper Tribunal.
+      Actionability 3 rather than 1: the reasoning generalises, following the practice at
+      2026-09-07-us-003 and 2026-09-14-us-004, because the discount analysis sets out what OFSI
+      treats as a qualifying disclosure. Reach 5 because the population is any organisation
+      taking payments from third parties, not a licence category. entity_scope is a judgment
+      call: the real population is non-financial organisations with no screening function and
+      the register has no value for it, so all_regulated_firms is used as least-wrong.
+
+    required_action: >-
+      Non-financial organisations taking large third-party payments should confirm they screen
+      payers against the UK Sanctions List and should set a documented process for responding to
+      a bank's sanctions query, including who reports to OFSI, within what period, and to what
+      evidential standard.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-14-uk-002
+    jurisdiction: UK
+    regulator: Financial Conduct Authority
+    regulator_short: FCA
+    instrument_type: enforcement
+    title: >-
+      On 11 December 2026, FCA refused two lenders Annex 1 entry
+    reference: Grosvenor Funding Ltd and Grosvenor Funding (North West) Limited refused Annex 1 registration, Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+    published: 2026-12-11
+    effective: 2026-12-07
+    deadline: null
+    deadline_type: null
+    source_url: https://fca.org.uk/news/news-stories/grosvenor-funding-ltd-and-grosvenor-funding-north-west-limited-refused-annex-1-registration
+    verified: 2026-12-14
+
+    entity_scope: [all_regulated_firms]
+    functions_affected: [compliance, financial_crime, legal, board]
+
+    scores:
+      actionability: 3
+      reach: 3
+
+    rationale: >-
+      The FCA refused, on 7 December 2026 and published on 11 December, applications by two
+      connected short-term bridging lenders to register as Annex 1 financial institutions under
+      the 2017 Money Laundering Regulations, and states that each firm must stop lending
+      immediately. The published page gives no detailed reasons and cites no regulation numbers;
+      it links to the FCA's earlier communications to Annex 1 firms about AML weaknesses,
+      including its 2024 letter to chief executives. No referral to the Upper Tribunal is
+      mentioned on the page. Actionability 3 because the reasoning generalises to an identified
+      population the FCA has been writing to for two years, and firms are expected to evidence a
+      position on their own registration. Reach 3 as a sub-population: Annex 1 firms, which is
+      bridging and development lenders, commercial finance, factoring and safe custody providers.
+      The second-order effect is on funders rather than the firms: a refusal stops the business
+      rather than fining it, which makes the status of a borrower's Annex 1 registration a
+      diligence question that does not currently appear on most term sheets. entity_scope is a
+      judgment call: Annex 1 firms are registered rather than authorised and the register has no
+      value for them.
+
+    required_action: >-
+      Annex 1 firms should test their AML systems and controls against the FCA's 2024 Dear CEO
+      letter before their next registration event, and lenders to Annex 1 firms should confirm
+      the registration status of each borrower.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-14-uk-003
+    jurisdiction: UK
+    regulator: Prudential Regulation Authority
+    regulator_short: PRA
+    instrument_type: consultation_paper
+    title: >-
+      By 8 March 2027, respond to PRA depositor protection CP18/26
+    reference: CP18/26, Depositor Protection and further Financial Services Compensation Scheme related policy changes
+    published: 2026-12-08
+    effective: null
+    deadline: 2027-03-08
+    deadline_type: consultation_close
+    source_url: https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/depositor-protection-and-further-fscs-related-policy-changes-consultation-paper
+    verified: 2026-12-14
+
+    entity_scope: [credit_institutions, insurers]
+    functions_affected: [compliance, finance, operations, legal]
+
+    scores:
+      actionability: 3
+      reach: 4
+
+    rationale: >-
+      The PRA proposes raising the annual FSCS levy limit on deposit liabilities from 1.5 billion
+      pounds to 3 billion, extending the period firms may defer levy payments to up to one year
+      and renewable at Bank Rate plus 2 per cent with deferred sums credited to the funding class
+      or refunded to firms that covered a shortfall, extending protection to deposits made by
+      credit unions and to public authorities that are not small local authorities while removing
+      the annual confirmation requirement for small local authorities, extending temporary high
+      balance protection to registered charities for single donations or legacies of at least
+      120,000 pounds, and making technical changes including an amendment so that electronic
+      assignments of rights comply with Scottish law. It applies to PRA-authorised banks,
+      building societies and credit unions, overseas firms with deposits held by a UK branch or
+      subsidiary, PRA-authorised insurers including those in Gibraltar, the Channel Islands and
+      the Isle of Man, FSCS Limited and depositors. Responses are due 8 March 2027, final rules
+      are expected in 2027 H1 and the changes would apply from 1 July 2027. Actionability 3
+      because firms are expected to evidence a position on a consultation that changes who is
+      protected rather than introducing a new rule for them, per 2026-11-02-uk-002. Reach 4 as a
+      defined licence category. Note for operations: firms should update their Exclusions List as
+      soon as reasonably practicable after final rules, with no set transitional period.
+
+    required_action: >-
+      Deposit-takers should model the levy limit increase against their own FSCS funding
+      forecast and identify which currently excluded depositors, credit unions, public
+      authorities and registered charities, would become protected.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-14-uk-004
+    jurisdiction: UK
+    regulator: Bank of England
+    regulator_short: BoE
+    instrument_type: supervisory_statement
+    title: >-
+      On 9 December 2026, BoE launched Systemic Resilience Council
+    reference: First meeting of the Systemic Resilience Council
+    published: 2026-12-09
+    effective: null
+    deadline: null
+    deadline_type: null
+    source_url: https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council
+    verified: 2026-12-14
+
+    entity_scope: [credit_institutions, payment_service_providers, insurers]
+    functions_affected: [risk, technology, operations, board]
+
+    scores:
+      actionability: 2
+      reach: 4
+
+    rationale: >-
+      The Systemic Resilience Council met for the first time on 2 December 2026, reported on 9
+      December. It is co-chaired by the Deputy Governor for Financial Stability and the Deputy
+      Governor for Prudential Regulation, and its membership is twenty firms spanning banks,
+      financial market infrastructure and insurers, plus UK Finance, the Bank, the PRA, the FCA,
+      HM Treasury and the National Cyber Security Centre. Four initial workstreams were agreed:
+      recovery of core banking and payment services after severe cyber disruption, recovery of
+      sterling rates markets including gilts, risks and opportunities from frontier AI models for
+      cyber defence, and cryptographic agility for post-quantum cryptography. Work will be
+      coordinated with existing groups including the Cross-Market Operational Resilience Group,
+      and the Council next meets in summer 2027. Actionability 2: direction of travel is visible
+      and planning assumptions move, but no obligation arises and the page names no deliverables
+      or deadlines. Reach 4 because the workstreams define the operational resilience agenda for
+      a defined set of sectors. The consequence worth recording is a composition question rather
+      than a criticism: the dependencies that drive systemic operational risk sit substantially
+      with providers who are not members, and the critical third parties regime is where that
+      gap is currently addressed. Continues the thread at 2026-11-23-uk-001.
+
+    required_action: >-
+      Firms should map their own recovery plans for core banking, payments and sterling rates
+      activity against the four workstreams, and track outputs ahead of the summer 2027 meeting.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-14-uk-005
+    jurisdiction: UK
+    regulator: National Crime Agency
+    regulator_short: NCA
+    instrument_type: enforcement
+    title: >-
+      On 8 December 2026, NCA recovered 7m under two further UWOs
+    reference: Luxury London properties forfeited following two further Unexplained Wealth Orders
+    published: 2026-12-08
+    effective: null
+    deadline: null
+    deadline_type: null
+    source_url: https://www.nationalcrimeagency.gov.uk/news/luxury-london-properties-forfeited-following-two-further-unexplained-wealth-orders
+    verified: 2026-12-14
+
+    entity_scope: [credit_institutions, designated_non_financial_businesses]
+    functions_affected: [financial_crime, compliance, onboarding]
+
+    scores:
+      actionability: 2
+      reach: 3
+
+    rationale: >-
+      Two settlements totalling around 7 million pounds followed Unexplained Wealth Orders and
+      freezing orders granted in July 2025 by the High Court. The first concerns an individual
+      convicted in Singapore's money laundering investigation, sentenced to 15 months and having
+      forfeited the equivalent of 91.5 million pounds there, whose only identified UK asset was a
+      Canary Wharf flat bought in December 2021 for 1,780,000 pounds without a mortgage; the NCA
+      will sell it and retain 85 per cent of proceeds. The second concerns an individual under an
+      interim anonymity order, covering two London properties bought for 3.8 million and about
+      1.2 million pounds and about 1.1 million in UK bank accounts, settled with High Court
+      approval on 20 November 2026, with the NCA retaining 90 per cent of proceeds, about 5.6
+      million pounds. The NCA states it is increasing its use of UWOs and that total UK assets
+      denied in the Singapore-linked cases now stand at 82 million pounds. Actionability 2
+      rather than 3: the asset recovery outcome itself teaches a firm little that is new, and the
+      transferable point is the stated intention to use the power more often, which moves a
+      planning assumption rather than requiring evidence of a position. Reach 3 as a
+      sub-population: mortgage-free high-value residential purchases by overseas persons, and the
+      estate agents, conveyancers and private banks around them.
+
+    required_action: >-
+      Firms handling high-value UK property purchases should check that source-of-funds evidence
+      for mortgage-free purchases by overseas customers would withstand a UWO application.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-14-uk-006
+    jurisdiction: UK
+    regulator: Financial Conduct Authority
+    regulator_short: FCA
+    instrument_type: enforcement
+    title: >-
+      On 11 December 2026, High Court froze Hunter Jones assets
+    reference: High Court freezes assets of Hunter Jones
+    published: 2026-12-11
+    effective: null
+    deadline: null
+    deadline_type: null
+    source_url: https://www.fca.org.uk/news/press-releases/high-court-freezes-assets-hunter-jones
+    verified: 2026-12-14
+
+    entity_scope: [all_regulated_firms]
+    functions_affected: [legal, compliance]
+
+    scores:
+      actionability: 1
+      reach: 2
+
+    rationale: >-
+      The FCA has begun High Court proceedings against Osborne Baldwin Limited, trading as
+      Hunter Jones and Hunter Jones Group, and its director, alleging regulated activity without
+      authorisation and the promotion of loan notes. At a hearing on 11 December 2026 the court
+      froze the company's assets and granted an interim injunction barring it from carrying out
+      regulated activity without authorisation and from promoting to ordinary retail investors;
+      the company was not represented. The judge reserved his decision in respect of the
+      director, who was represented. These are allegations, not findings, and the measures are
+      interim. The FCA seeks a permanent injunction and the return of money to investors, and no
+      trial date is set. The page gives no amounts raised and no investor numbers. Actionability
+      1 and reach 2: an unauthorised business injunction carries no transferable control lesson
+      for regulated firms. Recorded because it is dated and because the FCA's use of interim
+      asset freezes in unauthorised-business cases is a thread worth following.
+
+    required_action: >-
+      None for regulated firms. Distributors and introducers of loan notes should note that the
+      injunction restricts promotion to ordinary retail investors pending trial.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-14-eu-001
+    jurisdiction: EU
+    regulator: European Commission
+    regulator_short: EC
+    instrument_type: rule_final
+    title: >-
+      On 7 December 2026, EU high-risk list adds three, drops five
+    reference: Delegated regulation updating the list of high-risk third countries under Article 9 of Directive (EU) 2015/849, number not stated on the page
+    published: 2026-12-07
+    effective: null
+    deadline: null
+    deadline_type: null
+    source_url: https://finance.ec.europa.eu/news/commission-updates-list-high-risk-third-countries-support-international-fight-against-financial-2026-12-07_en
+    verified: 2026-12-14
+
+    entity_scope: [credit_institutions, payment_service_providers, e_money_institutions, crypto_asset_service_providers, designated_non_financial_businesses]
+    functions_affected: [compliance, financial_crime, onboarding, operations]
+
+    scores:
+      actionability: 4
+      reach: 5
+
+    rationale: >-
+      The Commission adopted an updated list of high-risk third countries with strategic AML/CFT
+      deficiencies under Article 9 of the fourth Anti-Money Laundering Directive, taking account
+      of the FATF list of jurisdictions under increased monitoring. Iraq, Kuwait and Papua New
+      Guinea are added. Algeria, Cote d'Ivoire, the Democratic Republic of Congo, Monaco and
+      Namibia are removed. Obliged entities must apply enhanced vigilance to transactions
+      involving listed jurisdictions. The instrument goes to the European Parliament and the
+      Council for scrutiny and applies 20 days after publication in the Official Journal; the
+      page gives no calendar dates for either step and no delegated regulation number, which is
+      why effective and deadline are both null. Actionability 4 per the amendment of 6 October
+      2026: final text awaiting adoption with a defined application period. Reach 5 as it touches
+      every EU obliged entity. The harder half of the change is the removals, not the additions:
+      a firm still applying enhanced due diligence to Monaco or Algeria once the regulation
+      applies is applying measures it cannot justify from its own risk assessment. A catch-up
+      record: published in the 1 to 7 December window, which no edition covered. instrument_type
+      is rule_final, the taxonomy row for an EU Delegated Act, rather than legislation.
+
+    required_action: >-
+      Decide and document now whether the list change will be implemented on adoption, on
+      Official Journal publication plus 20 days, or on a fixed internal date, and plan the
+      de-escalation of the five removed jurisdictions as a controlled change rather than leaving
+      restrictions in place by default.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-14-eu-002
+    jurisdiction: EU
+    regulator: European Securities and Markets Authority
+    regulator_short: ESMA
+    instrument_type: consultation_paper
+    title: >-
+      By 12 February 2027, respond to ESMA active account review
+    reference: Call for Evidence on the effectiveness of the Active Account Requirement
+    published: 2026-12-11
+    effective: null
+    deadline: 2027-02-12
+    deadline_type: consultation_close
+    source_url: https://www.esma.europa.eu/press-news/esma-news/esma-seeks-market-input-assess-effectiveness-active-account-requirement
+    verified: 2026-12-14
+
+    entity_scope: [credit_institutions, investment_firms]
+    functions_affected: [compliance, operations, risk]
+
+    scores:
+      actionability: 3
+      reach: 3
+
+    rationale: >-
+      ESMA seeks market input on whether the Active Account Requirement works in practice,
+      specifically whether it is reducing reliance on systemically important third-country CCPs
+      and strengthening the resilience of EU clearing markets, and on measures that could
+      complement the framework. Responses are due 12 February 2027 on the attached form, and the
+      input feeds a comprehensive effectiveness assessment planned for later in 2027. Addressed
+      to market participants including CCPs, clearing members, their clients and other
+      stakeholders. Actionability 3 because firms subject to the requirement are expected to
+      evidence a position on a framework that already binds them, per 2026-11-02-uk-002, rather
+      than the 2 given to a proposal not in force. Reach 3 as a sub-population defined by
+      clearing activity. The practical reading is that a call for evidence on effectiveness one
+      year into a regime is where the case for tightening or relaxing it gets built, and firms
+      that do not respond will be governed by the responses of those who do.
+
+    required_action: >-
+      Clearing members and their clients should prepare a response setting out actual costs and
+      operational effects of the active account obligation, with data, before 12 February 2027.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-14-eu-003
+    jurisdiction: EU
+    regulator: European Banking Authority
+    regulator_short: EBA
+    instrument_type: supervisory_statement
+    title: >-
+      On 8 December 2026, EBA proposed cutting supervisor notices
+    reference: Opinion on the deletion of certain provisions on regulatory notifications
+    published: 2026-12-08
+    effective: null
+    deadline: null
+    deadline_type: null
+    source_url: https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-simplifying-regulatory-notification-requirements-competent-authorities
+    verified: 2026-12-14
+
+    entity_scope: [all_regulated_firms]
+    functions_affected: [compliance, data]
+
+    scores:
+      actionability: 1
+      reach: 2
+
+    rationale: >-
+      In an Opinion to the European Commission the EBA proposes removing a number of regulatory
+      notification requirements across EU financial legislation that it describes as obsolete,
+      redundant or low-value-added, with the aim of reducing the administrative burden on
+      competent authorities while preserving effective oversight. The obligations concerned are
+      those requiring competent authorities to notify the EBA of certain supervisory decisions
+      and of regulatory options and discretions. Actionability 1 and reach 2: the addressees are
+      the Commission and competent authorities, not firms, and no obligation on a firm changes.
+      Recorded because it is dated and because the supervisory reporting thread matters to firms
+      that have to feed those notifications. Limitation stated plainly: the press release names
+      no specific notification requirement and gives no consultation deadline or hearing date,
+      and the linked Opinion PDF was not read this run, so the scope of the deletions is unknown.
+      instrument_type is supervisory_statement, the taxonomy row for an EU Opinion.
+
+    required_action: >-
+      None for firms. Read the Opinion itself before assuming any firm-facing notification is
+      affected.
+
+    status: open
+    supersedes: null
