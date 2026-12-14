@@ -34,16 +34,15 @@ items:
     regulator_short: FCA
     instrument_type: rule_final
     title: >-
-      FCA cryptoasset authorisation gateway opens on 30 September 2026, with the
-      regime coming into force on 25 October 2027 and existing registrations not
-      converting automatically
+      FCA publishes cryptoasset perimeter guidance, with the authorisation gateway
+      opening on 30 September 2026 and the regime coming into force on 25 October 2027
     reference: PS26/18 Cryptoasset Perimeter Guidance
     published: 2026-09-16
     effective: 2027-10-25
     deadline: null
     deadline_type: null
     source_url: https://www.fca.org.uk/news/press-releases/crypto-firms-get-guidance-how-new-regime-applies
-    verified: 2026-09-29
+    verified: 2026-12-14
 
     entity_scope:
       - crypto_asset_service_providers
@@ -59,29 +58,33 @@ items:
       reach: 4
 
     rationale: >-
-      Final perimeter guidance on which cryptoasset activities require
-      authorisation. The press release states that the authorisation gateway
-      for firms will open on 30 September 2026 and that the regime comes into
-      force on 25 October 2027. The load-bearing point for firms already
-      registered under the Money Laundering Regulations is that an MLR
-      registration is a financial crime supervision status while the new
-      permissions are conduct authorisations, with threshold conditions, a
-      business model to defend and a senior management regime attached. Firms
-      already authorised as e-money issuers or payment institutions may need a
-      variation of permission rather than a fresh application, which changes
-      the timetable. DATE UNCONFIRMED - the 23 September edition also recorded
-      28 February 2027 as a transitional-route application deadline, sourced to
-      PS26/18. That date does not appear in this press release and was not
-      re-verified on 29 September 2026, so it is deliberately not recorded in
-      any date field here. It should be confirmed against PS26/18 itself before
-      being relied on, because if correct it is the operative deadline rather
-      than October 2027.
+      Final perimeter guidance setting out how the law underpinning the UK cryptoasset
+      regime applies to firms and which activities may require FCA authorisation. The
+      press release names activities including issuing qualifying stablecoins, operating
+      cryptoasset trading platforms, dealing and arranging deals, safeguarding
+      cryptoassets and arranging cryptoasset staking. It states that applications for
+      authorisation open from 30 September 2026 and that the regime comes into force on
+      25 October 2027. The Government has made targeted changes to the legislation,
+      including limited exclusions and clarifications for certain technical service
+      providers, and the FCA said it would consult in October 2026 on targeted updates
+      to the guidance covering UK qualifying stablecoins, proprietary trading and market
+      making, certain technology providers, decentralised protocols, safeguarding
+      involving central securities depositaries and financial promotions. The register's
+      reading, not the release's, is that firms registered under the Money Laundering
+      Regulations hold a financial crime supervision status rather than a conduct
+      authorisation, so registration does not answer whether authorisation is needed.
+      Verification on 2026-12-14 read the press release: it removed from the title a
+      statement that existing registrations do not convert automatically, and from the
+      rationale a statement about firms needing a variation of permission, neither of
+      which the release makes, and it replaced the unconfirmed 28 February 2027 note:
+      that application date is recorded from the FCA's gateway page at
+      2026-10-06-uk-001.
 
     required_action: >-
-      Map current activities to the five authorisation buckets and determine
-      whether a new authorisation or a variation of permission is required.
-      Confirm the transitional-route deadline against PS26/18 directly and put
-      that date, not the October 2027 commencement, in front of the board.
+      Map current activities against the activities the perimeter guidance describes and
+      decide whether authorisation is needed. For the application date, work from
+      2026-10-06-uk-001, not from the October 2027 commencement, and watch for the
+      outcome of the FCA's October 2026 consultation on updates to the guidance.
 
     status: open
     supersedes: null
@@ -92,15 +95,15 @@ items:
     regulator_short: FCA
     instrument_type: supervisory_statement
     title: >-
-      Defence Against Money Laundering SAR threshold raised to £3,000, removing a
-      tranche of low-value consent requests and leaving the judgment with the firm
+      FCA says it supported raising the Defence Against Money Laundering SAR threshold
+      to £3,000, producing fewer low-value reports
     reference: null
     published: 2026-09-17
     effective: null
     deadline: null
     deadline_type: null
     source_url: https://www.fca.org.uk/news/speeches/financial-crime-protecting-hive
-    verified: 2026-09-29
+    verified: 2026-12-14
 
     entity_scope:
       - all_regulated_firms
@@ -114,23 +117,33 @@ items:
       reach: 5
 
     rationale: >-
-      Stated in a speech by the FCA's Executive Director of Enforcement and
-      Market Oversight at the Law Society Economic Crime Conference. The speech
-      records the threshold as raised to £3,000, producing fewer low-value
-      reports and more capacity to focus on higher-risk activity. Recorded as a
-      supervisory statement because the change was announced in a speech rather
-      than in a published instrument; no commencement date is given and none is
-      recorded here. The consequence for firms is not volume relief but the
-      transfer of a judgment. Below the threshold the consent request is no
-      longer available as a statutory defence, so the transaction still needs a
-      decision, the suspicion still needs handling, and the firm owns the
-      outcome. Fewer reports means each remaining decision carries more weight.
+      Stated in a speech by Steve Smart, the FCA's executive director of enforcement and
+      market oversight, at the Law Society Economic Crime Conference on 17 September
+      2026, published as a drafted speech that may differ from the version delivered.
+      The speech says industry told the FCA the old Defence Against Money Laundering
+      Suspicious Activity Report threshold generated too many low-value reports, that
+      the FCA agreed and supported raising it to £3,000, and that this has led to fewer
+      low-value reports and more capacity for higher-risk activity. It gives the change
+      as an example of prioritisation under the nine financial crime priorities.
+      Recorded as a supervisory statement because the change is reported in a speech
+      rather than in a published instrument; the speech does not say who made the change
+      or when it took effect, and none is recorded here. The register's reading is that
+      fewer consent requests leave more decisions on suspicious activity below the
+      threshold to the firm's own documented judgment. Verification on 2026-12-14 read
+      the speech: it corrected the title, which presented the FCA as raising the
+      threshold when the speech says the FCA supported raising it, and removed a
+      statement that below the threshold a consent request is no longer available as a
+      statutory defence, which the speech does not say and which states the legal effect
+      of the threshold more firmly than the source allows. Actionability 4 was set when
+      the record was written and is left unchanged; a statement in a speech is closer to
+      the level 3 or 2 description in rubric.md, and the score is flagged for review
+      rather than changed on this pass.
 
     required_action: >-
-      Re-paper the internal escalation standard for suspicions falling below the
-      threshold, so that the judgment the consent request used to substitute for
-      is documented and owned. Confirm the commencement of the change with the
-      relevant published source before relying on the threshold operationally.
+      Confirm the change and its commencement from the published instrument before
+      relying on the £3,000 threshold operationally, then re-paper the internal
+      escalation standard for suspicions falling below it so the decision is documented
+      and owned.
 
     status: open
     supersedes: null
@@ -149,7 +162,7 @@ items:
     deadline: null
     deadline_type: null
     source_url: https://www.fca.org.uk/news/speeches/financial-crime-protecting-hive
-    verified: 2026-09-29
+    verified: 2026-12-14
 
     entity_scope:
       - designated_non_financial_businesses
@@ -163,16 +176,19 @@ items:
       reach: 4
 
     rationale: >-
-      The same speech states that the FCA will begin to take on responsibility
-      for AML supervision of 60,000 entities in the legal and accounting sectors
-      at the back end of 2028, using a risk-based, intelligence-led approach. No
-      month is stated, so no date is recorded in the effective field. This
-      consolidates professional-body supervision into a statutory regulator with
-      enforcement powers and a data operation, which addresses the most
-      criticised gap in the UK AML regime. Direction of travel for now, hence
-      actionability 2, but it changes who correspondent and client-account
-      relationships with law firms and accountancy practices ultimately answer
-      to, which is a planning assumption worth moving early.
+      The same speech of 17 September 2026 states that at the backend of 2028 the FCA
+      will begin to take on responsibility for AML supervision of 60,000 entities in the
+      legal and accounting sectors, with a risk-based, intelligence-led approach, and
+      that the FCA is already working with the Professional Body Supervisors and
+      engaging some of the firms it will regulate. No month is stated, so no date is
+      recorded in the effective field. Direction of travel for now, hence actionability
+      2. The register's reading is that it changes who correspondent and client-account
+      relationships with law firms and accountancy practices ultimately answer to, which
+      is a planning assumption worth moving early. Verification on 2026-12-14 read the
+      speech: it removed statements that the transfer gives a statutory regulator
+      enforcement powers and a data operation and addresses the most criticised gap in
+      the UK AML regime, which are assessments the speech does not make, and added the
+      work with the Professional Body Supervisors, which it does.
 
     required_action: >-
       Firms banking or servicing legal and accountancy practices should note the
@@ -189,16 +205,16 @@ items:
     regulator_short: EBA
     instrument_type: guidelines
     title: >-
-      EBA final Guidelines on the management of third-party risk bring non-ICT
-      providers into the same framework as ICT ones, with a two-year transitional
-      period
+      EBA final Guidelines on third-party risk management focus on arrangements
+      supporting critical or important functions across ICT and non-ICT services, with a
+      two-year transitional period
     reference: null
     published: 2026-09-18
     effective: null
     deadline: null
     deadline_type: null
     source_url: https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-its-final-guidelines-management-third-party-risk-delivering-more-proportionate-and
-    verified: 2026-09-29
+    verified: 2026-12-14
 
     entity_scope:
       - credit_institutions
@@ -216,21 +232,29 @@ items:
       reach: 5
 
     rationale: >-
-      Final Guidelines covering the full lifecycle of a third-party arrangement:
-      risk assessment and due diligence, contracting, subcontracting, monitoring,
-      documentation and exit strategies. They promote a holistic approach across
-      ICT and non-ICT services and are scoped to arrangements supporting critical
-      or important functions, where disruption would materially impair the
-      performance of the financial entity. DORA already covers ICT third parties;
-      the significant part here is that non-ICT providers come into the same
-      framework, which for a financial crime function means the outsourced KYC
-      bureau, the offshore alert-review team and the CDD remediation vendor move
-      from a procurement folder into a resilience register. The proportionality
-      cuts both ways: scoping by critical-or-important function means the first
-      supervisory question becomes why a given arrangement is not critical.
-      DATE UNCONFIRMED - the press release states a two-year transitional period
-      but does not give a date of application, so no date is recorded here and
-      none should be inferred from the transitional period alone.
+      Final Guidelines, published on 18 September 2026 as part of the EBA's work to
+      simplify its framework and described as aligned with DORA. They focus on
+      third-party arrangements supporting critical or important functions, whose
+      disruption would materially impair the performance of a financial entity, and the
+      EBA says concentrating on these reduces operational and supervisory burden for
+      less material arrangements. They promote a holistic approach across ICT and
+      non-ICT services and cover the full lifecycle of an arrangement: risk assessment
+      and due diligence, contracting, subcontracting, monitoring, documentation and exit
+      strategies. They take account of the Basel Committee Principles for the Sound
+      Management of Third-Party Risk and are issued under Article 74 of Directive
+      2013/36/EU, with PSD2, IFD, MiFID II and MiCAR provisions taken into account. A
+      two-year transitional period applies. The register's reading is that for a
+      financial crime function the outsourced KYC bureau, offshore alert review and CDD
+      remediation vendors are the non-ICT arrangements to test against the critical or
+      important function definition, and that scoping by that definition makes the first
+      supervisory question why an arrangement is not critical. DATE UNCONFIRMED: the
+      release gives no date of application and the Guidelines are listed as final and
+      awaiting translation, so no date is recorded and none should be inferred from the
+      transitional period. Verification on 2026-12-14 read the press release: it removed
+      a statement that the Guidelines bring non-ICT providers into the same framework as
+      ICT ones, which the release does not say, and added the simplification purpose and
+      burden reduction for less material arrangements, which was the point of the
+      release and was missing.
 
     required_action: >-
       Identify third-party arrangements supporting critical or important
@@ -256,7 +280,7 @@ items:
     deadline: 2026-09-27
     deadline_type: consultation_close
     source_url: https://www.amla.europa.eu/policy/public-consultations
-    verified: 2026-09-29
+    verified: 2026-12-14
 
     entity_scope:
       - designated_non_financial_businesses
@@ -270,14 +294,17 @@ items:
       reach: 3
 
     rationale: >-
-      Consultation on draft Regulatory Technical Standards governing how
-      supervisors assess the inherent and residual risk profile of obliged
-      entities in the non-financial sector. Opened 13 July 2026 and closed 27
-      September 2026 at 23:59 CEST, both re-read on the AMLA consultations page
-      on 29 September 2026. Recorded as closed. It is kept in the register rather
-      than dropped because the resulting standards determine how non-financial
-      obliged entities will be risk-rated by their supervisors, and the draft is
+      Consultation on draft Regulatory Technical Standards governing how supervisors
+      assess the inherent and residual risk profile of obliged entities in the
+      non-financial sector. Opened 13 July 2026 and closed 27 September 2026 at 23:59
+      CEST, both read on the AMLA consultations page on 29 September 2026 and again on
+      2026-12-14. Recorded as closed. It is kept in the register rather than dropped
+      because the resulting standards determine how non-financial obliged entities will
+      be risk-rated by their supervisors; the register's reading is that the draft is
       the best available indication of the methodology ahead of the final text.
+      Verification on 2026-12-14 confirmed the title and dates on the consultations
+      page, which still lists the consultation as closed, and marked the closing
+      paragraph as the register's assessment rather than AMLA's.
 
     required_action: >-
       The window to respond has passed. Non-financial obliged entities and their
