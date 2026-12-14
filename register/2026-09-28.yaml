@@ -31,16 +31,15 @@ items:
     regulator_short: FCDO
     instrument_type: legislation
     title: >-
-      Iran (Sanctions) (Amendment) Regulations 2026 take effect on 29
-      September, adding sectoral trade bans and financial, investment and
-      brokering prohibitions that reach indirect and third-country activity
+      Iran (Sanctions) (Amendment) Regulations 2026 take effect on 29 September, adding
+      sectoral trade bans and financial, insurance and transport restrictions
     reference: Iran (Sanctions) (Amendment) Regulations 2026
     published: 2026-09-08
     effective: 2026-09-29
     deadline: null
     deadline_type: null
     source_url: https://www.gov.uk/government/publications/notice-to-exporters-202618-iran-sanctions-amendments-effective-from-29-september-2026/nte-202618-iran-sanctions-amendments-effective-from-29-september-2026
-    verified: 2026-09-29
+    verified: 2026-12-14
 
     entity_scope:
       - all_regulated_firms
@@ -54,25 +53,37 @@ items:
       reach: 4
 
     rationale: >-
-      Amends the Iran (Sanctions) (Nuclear) (EU Exit) Regulations 2019 and the
-      Iran (Sanctions) Regulations 2023. New trade prohibitions cover energy,
-      precious metals, maritime technology, natural gas, oil products,
-      petrochemicals and sectoral software. New financial restrictions cover
-      loans, credit, investment, banking relationships and dealings in Iranian
-      sovereign bonds, and the financial services and brokering prohibitions
-      extend to indirect and third-country activity. Published by Notice to
-      Exporters 2026/18. The indirect and third-country reach is the
-      perimeter point: exposure is not limited to payments that touch Iran on
-      their face, so trade finance and correspondent books need reviewing for
-      the new sectors rather than only screening for names. Continues the
-      thread at 2026-09-14-uk-001.
+      Amends the Iran (Sanctions) (Nuclear) (EU Exit) Regulations 2019 and the Iran
+      (Sanctions) Regulations 2023, published by Notice to Exporters 2026/18 on 8
+      September 2026. New trade prohibitions cover energy-related goods and technology;
+      gold, precious metals and diamonds; maritime goods and technology; natural gas;
+      oil and petroleum products; petrochemicals; and sectoral software and technology,
+      with new Schedules 1A to 1I, and extend beyond exports to supply and delivery
+      including third country trade, technology transfer and ancillary services. New
+      financial restrictions on persons connected with Iran cover loans, credit and
+      investment, banking relationships and market access, a ban on insurance, and
+      dealings in Iranian sovereign bonds. Transport measures add powers to specify
+      ships and restrict their operation and related services, and prohibit Iranian
+      cargo aircraft landing in the UK. Strengthened nuclear controls extend to
+      technical assistance and to financial services and brokering, including indirect
+      and third-country activity. A new OTSI general licence and an amended OFSI general
+      licence cover certain activity relating to the Shah Deniz gas field from 29
+      September. The perimeter point is that trade finance and correspondent books need
+      reviewing for the new sectors rather than only screening for names. Continues the
+      thread at 2026-09-14-uk-001. Verification on 2026-12-14 read the notice: it
+      corrected the record, which had presented the indirect and third-country reach as
+      applying to the financial services and brokering prohibitions generally, when the
+      notice places it under the nuclear-related measures, and added the insurance ban,
+      the transport measures and the Shah Deniz licences, which were missing.
 
     required_action: >-
-      Confirm screening, trade finance and correspondent banking controls
-      reflect the new sectoral prohibitions and the financial restrictions from
-      29 September 2026, including brokering and indirect or third-country
-      activity. Review existing loans, credit, investment and banking
-      relationships and any holdings of or dealings in Iranian sovereign bonds.
+      Confirm screening, trade finance and correspondent banking controls reflect the
+      new sectoral prohibitions, the financial and insurance restrictions and the
+      ship-related measures from 29 September 2026, including nuclear-related brokering
+      through indirect or third-country activity. Review existing loans, credit,
+      investment, insurance and banking relationships and any holdings of or dealings in
+      Iranian sovereign bonds, and check whether any Shah Deniz activity relies on the
+      OTSI or OFSI general licence.
 
     status: open
     supersedes: null
@@ -134,16 +145,15 @@ items:
     regulator_short: FTC
     instrument_type: consultation_paper
     title: >-
-      FTC asks whether to update the Impersonation Rule to address platforms'
-      role in promoting impersonation scams - comment deadline not yet
-      confirmed
+      FTC asks whether to update the Impersonation Rule to address platforms' role in
+      promoting impersonation scams; comment deadline not yet confirmed
     reference: Rule on Impersonation of Government and Businesses
     published: 2026-09-24
     effective: null
     deadline: null
     deadline_type: null
     source_url: https://www.ftc.gov/news-events/news/press-releases/2026/09/ftc-seeks-public-comment-whether-update-rule-impersonation-government-businesses-address-platforms
-    verified: 2026-09-28
+    verified: 2026-12-14
 
     entity_scope:
       - credit_institutions
@@ -159,21 +169,27 @@ items:
       reach: 4
 
     rationale: >-
-      Advance notice of proposed rulemaking asking whether to update the Rule
-      on Impersonation of Government and Businesses, or take other action, to
-      address how digital platforms' advertising optimisation practices help
-      scammers impersonate legitimate businesses and government agencies. The
-      FTC cites nearly $3.5 billion in reported impersonation losses in 2025,
-      more than one million imposter scam reports, $2.1 billion in
-      social-media-related losses and around 30% of victims first contacted on
-      social media. DATE UNCONFIRMED - comments are due 60 days after
-      publication in the Federal Register, and that publication date has not
-      been confirmed, so the deadline field is deliberately left empty and
-      this item will not appear in the deadline calendar until it is set.
-      Existing fraud liability regimes put the duty on the institution nearest
-      the money; this asks whether the party that sold the reach should carry
-      some of it, which is why it is recorded for banks and payment firms
-      rather than platforms.
+      Advance notice of proposed rulemaking, approved for publication on a 2-0
+      Commission vote, asking whether to update the Rule on Impersonation of Government
+      and Businesses, propose a new rule or take non-regulatory action on online
+      platforms' ad-optimisation practices that the FTC says may be furthering
+      impersonation scams. It seeks comment on the financial incentives behind those
+      tools, whether they are unfair or deceptive acts or practices, how prevalent they
+      are, and measures such as vetting advertisers, monitoring and removing
+      impersonation ads and disciplining offending advertisers. The FTC states that
+      consumers reported losing nearly $3.5 billion to impersonation scams in 2025
+      across more than 1 million reports, and that nearly 30% of consumers who reported
+      losing money in 2025 were first contacted on social media, with reported losses of
+      $2.1 billion. DATE UNCONFIRMED: comments are due 60 days after publication in the
+      Federal Register, and that publication date has not been confirmed, so the
+      deadline field is left empty and this item will not appear in the deadline
+      calendar until it is set. The register's reading is that existing fraud liability
+      regimes put the duty on the institution nearest the money and this asks whether
+      the party that sold the reach should carry some of it, which is why it is recorded
+      for banks and payment firms. Verification on 2026-12-14 read the release: it
+      replaced around 30% with the release's nearly 30%, recorded that the FTC says the
+      practices may be furthering scams rather than stating that they do, and added the
+      non-regulatory option and the measures on which comment is sought.
 
     required_action: >-
       Monitor for Federal Register publication and set the comment deadline
@@ -295,7 +311,7 @@ items:
     deadline: null
     deadline_type: null
     source_url: https://www.fca.org.uk/news/press-releases/firms-crack-down-money-mules-need-do-more
-    verified: 2026-09-29
+    verified: 2026-12-14
 
     entity_scope:
       - credit_institutions
@@ -311,30 +327,36 @@ items:
       reach: 5
 
     rationale: >-
-      Survey of 35 financial institutions. Suspected mule accounts closed rose
-      from 184,935 in 2023 to 233,269 in 2024 and 238,396 in 2025. Closures were
-      highest among customers aged 26-39 at 91,073 and grew fastest in the 40-49
-      group, 37,274 in 2025 against 25,760 in 2024; customers aged 25 and under
-      accounted for 85,425. The operative finding is not the volume but the
-      statement that criminals move funds through multiple accounts before
-      cashing out, typically between the second and fifth account. A detection
-      programme concentrated on the first receiving account is working the layer
-      the criminal expects to lose, while the accounts two to five hops out
-      present as ordinary customers receiving ordinary sterling transfers from
-      ordinary UK banks. That is a monitoring design question rather than a
-      tuning one. Actionability 3 because no rule changed and no date attaches,
-      but the FCA has stated an expectation firms must be able to evidence a
-      position against. The FCA describes working with the National Crime
-      Agency, the Home Office and HM Treasury on intelligence sharing, and a
-      public-private working cell established with 22 regulated firms in 2025.
+      Multi-firm review based on a survey of 35 retail banks, building societies,
+      challenger banks, payment institutions and e-money institutions. Suspected mule
+      accounts closed rose from 184,935 in 2023 to 233,269 in 2024 and 238,396 in 2025.
+      The FCA cautions that the increase could reflect customer growth and better
+      identification rather than a higher proportion of mules. Closures were highest
+      among customers aged 26 to 39 at 91,073 and rose most sharply among those aged 40
+      to 49, 37,274 in 2025 against 25,760 in 2024; customers aged 25 and under
+      accounted for 85,425. The FCA found criminals moved fraudulent funds through
+      multiple accounts, usually cashing out between the second and fifth account, by
+      which stage payments are harder to detect and trace, which it says shows firms
+      need to act as early as possible. Some accounts had been used repeatedly for mule
+      activity and for fraud before closure, card payments were the most common cash-out
+      method, and retail banks carried most mule transaction volume while other firms
+      saw fewer but higher-value transactions. The FCA is working with industry on a
+      money mule action plan under the nine system priorities led with the NCA, the Home
+      Office and HM Treasury, including better intelligence sharing, and set up a
+      public-private cell with 22 regulated firms in 2025 that looked at 140 cases.
+      Actionability 3 because no rule changed and no date attaches, but the FCA has
+      stated an expectation firms must be able to evidence a position against.
+      Verification on 2026-12-14 read the release: it added the FCA's caveat on what the
+      closure increase means and the card cash-out finding, and removed a statement that
+      detection concentrated on the first receiving account works the layer criminals
+      expect to lose, an inference the release does not make and one that runs against
+      its call to act as early as possible.
 
     required_action: >-
-      Establish where in the chain your mule closures actually sit. If they
-      cluster at the first receiving account, the closure count measures effort
-      rather than effectiveness. Review whether monitoring can see an account
-      whose inbound is almost entirely from other UK current accounts, held
-      briefly and paid out fast, and review what is passed to the next firm at
-      the point of closure.
+      Establish where in the chain your mule closures sit and how early detection
+      happens. Review whether monitoring can see card-based cash-out that resembles
+      ordinary spending, and what is shared with other firms and law enforcement at the
+      point of closure.
 
     status: open
     supersedes: null
@@ -345,8 +367,8 @@ items:
     regulator_short: FCA
     instrument_type: enforcement
     title: >-
-      Twenty-one CFD firms closed since 2025 and three cancelling permissions,
-      after the FCA found UK authorisation used as a badge for linked overseas
+      Twenty-one CFD firms closed since 2025 and three cancelling permissions, after the
+      FCA challenged firms using UK authorisation as a badge for linked overseas
       companies
     reference: null
     published: 2026-09-25
@@ -354,7 +376,7 @@ items:
     deadline: null
     deadline_type: null
     source_url: https://www.fca.org.uk/news/press-releases/twenty-four-cfd-firms-closing-crackdown-misuse-uk-authorisation
-    verified: 2026-09-29
+    verified: 2026-12-14
 
     entity_scope:
       - investment_firms
@@ -368,21 +390,26 @@ items:
       reach: 3
 
     rationale: >-
-      Recorded as enforcement, though the published action is a mix of
-      supervisory and enforcement measures rather than a single Final Notice:
-      trading restrictions at some firms, required independent business reviews,
-      and two enforcement investigations in the most serious cases. The FCA found
-      firms doing minimal UK business that used their UK authorisation, in the
-      FCA's words, as a badge to make linked overseas companies look more
-      trustworthy than they really are, leaving consumers believing they held UK
-      protections that did not apply. This is a perimeter case rather than a
-      conduct case, and the structure it lands on is common well beyond CFDs:
-      payments, crypto, wealth and brokerage groups routinely hold one UK
-      permission while serving most clients through offshore affiliates. Reach 3
-      rather than 4 because the exposure follows a business model rather than a
-      licence category. The consequence for third parties is that an FCA
-      authorisation stops answering a diligence question and starts one:
-      authorised for what, at what volume, with whom sharing the name.
+      Recorded as enforcement, though the published action is a mix of supervisory and
+      enforcement measures rather than a single Final Notice: restrictions on trading,
+      required independent reviews of business, and enforcement investigations in the
+      two most serious cases. The FCA says it was concerned the firms were misusing
+      their authorised status and has been challenging CFD firms that carry out little
+      UK business but use their authorisation, in its words, as a badge to make linked
+      overseas companies look more trustworthy than they really are, giving consumers
+      the misleading impression that they deal with a UK-regulated firm and have UK
+      protections when they do not. It tells consumers to use the Firm Checker to avoid
+      overseas firms with names similar to UK firms. The register's reading is that this
+      is a perimeter case rather than a conduct case and that the structure, one UK
+      permission alongside offshore affiliates sharing a name, appears beyond CFDs; the
+      release itself is confined to CFD firms. Reach 3 rather than 4 because the
+      exposure follows a business model rather than a licence category. For third
+      parties, an FCA authorisation stops answering a diligence question and starts one:
+      authorised for what, at what volume, with whom sharing the name. Verification on
+      2026-12-14 read the release: it replaced found with the FCA's own concerned and
+      challenging, since the release reports concerns and actions rather than published
+      findings, and marked the read-across beyond CFD firms as the register's
+      assessment.
 
     required_action: >-
       Groups holding a UK authorisation alongside non-UK affiliates that share a
@@ -461,16 +488,15 @@ items:
     regulator_short: SEC
     instrument_type: enforcement
     title: >-
-      SEC censures OTC Link LLC and imposes a $575,000 penalty for nine years of
-      unremediated Regulation SCI policy failures identified across multiple
-      examinations
+      SEC censures OTC Link LLC and imposes a $575,000 penalty for Regulation SCI policy
+      failures from August 2016 to March 2025 that examiners repeatedly flagged
     reference: Regulation SCI Rules 1001(a)(1), 1001(a)(2), 1001(a)(3)
     published: 2026-09-22
     effective: null
     deadline: null
     deadline_type: null
     source_url: https://www.sec.gov/newsroom/press-releases/2026-91-sec-censures-otc-link-llc-repeated-compliance-failures-related-regulation-sci
-    verified: 2026-09-29
+    verified: 2026-12-14
 
     entity_scope:
       - investment_firms
@@ -484,21 +510,28 @@ items:
       reach: 2
 
     rationale: >-
-      Censure and a $575,000 civil penalty for failing to establish, maintain and
-      enforce written policies and procedures required by Regulation SCI between
-      August 2016 and March 2025, covering system security, access control and
-      application vulnerability management for the firm's alternative trading
-      system. Scored 1 for actionability under the rubric because it is an
-      enforcement outcome imposing no new obligation, and 2 for reach because SCI
-      entities are a narrow population. Recorded for continuity rather than
-      briefed, because the transferable point only becomes visible if a second
-      action lands on the same root cause. That point is that the conduct priced
-      here is not the control gap but the nine-year failure to close it after
-      examiners identified it: the SEC said the repeated failure to address
-      deficiencies showed a disregard for their findings and the overall
-      examinations process. That converts a technology deficiency into a
-      governance finding, and the read-across for any regulated firm is the age
-      of the oldest item on its own remediation log.
+      Settled order: censure, cease-and-desist order and a $575,000 civil penalty,
+      without admitting the findings, for failing between August 2016 and March 2025 to
+      establish, maintain and enforce written policies and procedures required by
+      Regulation SCI for OTC Link ATS, covering system security, access control, and
+      application vulnerability management, testing and remediation, in violation of
+      Rules 1001(a)(1), 1001(a)(2) and 1001(a)(3). Division of Examinations staff
+      examined the ATS several times during the period and each time flagged required
+      policies and procedures that had not been established or were kept in draft, and
+      the order finds the firm repeatedly failed to remediate promptly. Scored 1 for
+      actionability because it is an enforcement outcome imposing no new obligation, and
+      2 for reach because SCI entities are a narrow population. Recorded for continuity
+      rather than briefed. The conduct priced is the repeated failure to fix
+      deficiencies once flagged: the Chief of the Cyber and Emerging Technologies Unit
+      said it reflects a disregard for examiners' findings and the examinations process
+      and justifies a meaningful penalty, and that all SCI entities are expected to fix
+      issues promptly when identified. The register's read-across for any regulated firm
+      is the age of the oldest item on its own remediation log. Verification on
+      2026-12-14 read the release: it replaced nine years with the stated period, since
+      August 2016 to March 2025 is about eight and a half years and the release does not
+      say when the deficiencies were first flagged, added the cease-and-desist order,
+      the no-admission term and the testing and remediation limb, and recorded the
+      SCI-wide expectation the release states.
 
     required_action: >-
       None arising directly. Firms outside the SCI population may wish to
