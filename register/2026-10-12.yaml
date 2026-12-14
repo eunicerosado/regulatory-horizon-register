@@ -52,10 +52,7 @@ items:
     regulator_short: HMT
     instrument_type: legislation
     title: >-
-      From 1 February 2027 cryptoasset exchange and custodian wallet providers
-      must apply enhanced due diligence, senior management approval and a shell
-      bank prohibition to third-country correspondent relationships, under new
-      regulation 34A of the Money Laundering Regulations
+      By 1 February 2027, crypto firms apply correspondent EDD
     reference: >-
       Money Laundering and Terrorist Financing (Amendment) Regulations 2026,
       S.I. 2026/621, regulation 20 inserting regulation 34A into S.I. 2017/692
@@ -144,9 +141,7 @@ items:
     regulator_short: HMT
     instrument_type: legislation
     title: >-
-      From 25 October 2027 a substituted Schedule 6B governs changes in control
-      of registered cryptoasset businesses, taking effect for all remaining
-      purposes on the day the UK cryptoasset regime commences
+      By 25 October 2027, new Schedule 6B governs crypto control
     reference: >-
       Money Laundering and Terrorist Financing (Amendment) Regulations 2026,
       S.I. 2026/621, regulation 37 substituting Schedule 6B to S.I. 2017/692
