@@ -1,0 +1,842 @@
+window:
+  start: 2026-12-15
+  end: 2026-12-21
+  coverage: full
+  note: >-
+    Seventeen records: five US, five UK, seven EU. Fourteen cover items published between 15
+    and 18 December 2026. Three rebuild the missing 24 to 30 November 2026 window, as Eunice
+    decided on 14 December: us-005, the joint appraisal threshold release of 25 November, and
+    eu-004 and eu-005, AMLA consultations opened on 25 and 26 November. us-005 falls due within
+    60 days. The two AMLA consultations close 66 and 67 days after this window ends, just
+    outside the exception in SWEEP.md, and are recorded on that decision rather than under the
+    exception. FinCEN order FIN-2026-R002 of 24 November already has a record at
+    2026-12-14-us-007. FCA PS26/24 was dropped from the rebuild because it was published on 23
+    November. The EBA reporting framework v4.4 hotfix of 25 November was not re-read, so it has
+    no record. AMLA's Guidelines of 2 December on business-wide risk assessment and ongoing
+    monitoring are not recorded here because they are at 2026-12-07-eu-001 and
+    2026-12-07-eu-002. Sources that could not be read, and which must not be read as quiet: the
+    National Crime Agency and Payment Systems Regulator news listings, neither fetched, and the
+    Europol newsroom, JavaScript-only. The Council of the EU listings of 14 December on Russian
+    hybrid threats, foreign information manipulation and Iranian cyber designations were
+    surfaced in search, not fetched, and remain unswept.
+
+items:
+  - id: 2026-12-21-us-001
+    jurisdiction: US
+    regulator: United States Department of Justice
+    regulator_short: DOJ
+    instrument_type: enforcement
+    title: >-
+      On 17 December 2026, Block agreed $964m over Cash App AML
+    reference: >-
+      Justice Department release 26-1503, criminal information and three-year deferred
+      prosecution agreement, Block Inc.
+    published: 2026-12-17
+    effective: null
+    deadline: null
+    deadline_type: null
+    source_url: https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted
+    verified: 2026-12-21
+
+    entity_scope: [money_service_businesses, payment_service_providers, credit_institutions]
+    functions_affected: [financial_crime, compliance, technology, board]
+
+    scores:
+      actionability: 3
+      reach: 4
+
+    rationale: >-
+      Block Inc., the operator of Cash App, was charged with wilfully failing to maintain an
+      effective anti-money laundering programme, admitted the criminal violations and entered a
+      three-year deferred prosecution agreement, agreeing to forfeit $764,432,110 and pay a
+      $200,000,000 criminal penalty, a total of $964,432,110, with $200 million paid in 2025 to
+      resolve regulatory investigations credited against it. Conduct ran from at least November
+      2019 to about March 2023. The transferable point is that most of the named failures are
+      preventive rather than detective: controls blocking terminated users from reopening
+      accounts and closing linked accounts were removed, accounts per customer were unlimited
+      until a cap of ten per Social Security number in January 2023, and know-your-customer
+      checks allowed unlimited verification attempts. The release cites an internal Cash App
+      estimate that about 47 per cent of peer-to-peer Bitcoin volume between January 2022 and
+      February 2023, $423,958,224, was tied to customers whose accounts had been suspended or
+      terminated. Actionability 3 under the enforcement guidance in rubric.md: the published
+      failure prices an expectation that other firms should be able to evidence a position on.
+      The charge is deferred rather than resolved, which the instrument_type cannot show.
+
+    required_action: >-
+      Identify preventive controls that block rather than flag, and evidence for each whether it
+      has been relaxed, capped differently or removed in the last three years, by whom and on
+      what recorded rationale. Check whether account-creation limits and repeat-verification
+      limits exist at all.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-21-us-002
+    jurisdiction: US
+    regulator: Financial Crimes Enforcement Network
+    regulator_short: FinCEN
+    instrument_type: report
+    title: >-
+      On 18 December 2026, FinCEN tied $319bn to identity misuse
+    reference: >-
+      Financial Trend Analysis, Identity-Related Suspicious Activity Trends in Bank Secrecy Act
+      Data between 2019 and 2025: Fraud Dominates Threat Landscape
+    published: 2026-12-18
+    effective: null
+    deadline: null
+    deadline_type: null
+    source_url: https://www.fincen.gov/sites/default/files/100/FTA-Fraud-Dominates-Threat-Landscape.pdf
+    verified: 2026-12-21
+
+    entity_scope: [all_regulated_firms, credit_institutions, money_service_businesses]
+    functions_affected: [financial_crime, operations, onboarding, technology]
+
+    scores:
+      actionability: 2
+      reach: 5
+
+    rationale: >-
+      Drawn from about 28.5 million BSA reports filed between January 2019 and December 2025,
+      the analysis identifies for 2025 about 2.3 million identity-related reports totalling about
+      $319 billion, which it puts at about 1.04 per cent of US GDP. Fraud accounts for about 2
+      million reports and about $243 billion, stated as 83 per cent of identity-related volume
+      and 66 per cent of value. The report warns that typologies overlap, so the component
+      figures sum to more than the total, and the figures above keep its own approximations. The
+      consequential finding is the split by stage of the identity process: validation about 1.86
+      million reports and about $231 billion, authentication about 805,000 reports and about $131
+      billion and the fastest growing by volume at up 149.1 per cent since 2019, verification
+      about 153,000 reports and about $41 billion, the smallest of the three. Scored 2 because
+      the analysis imposes no obligation and carries no accompanying advisory, so planning
+      assumptions should move rather than controls, and 5 for reach because the filing
+      population spans every BSA-covered sector.
+
+    required_action: >-
+      Map existing identity controls to validation, authentication and verification and show
+      where spend sits against where loss sits. Confirm that identity-related filings are
+      reported to the board as a single figure rather than split between fraud and AML lines.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-21-us-003
+    jurisdiction: US
+    regulator: Office of Foreign Assets Control
+    regulator_short: OFAC
+    instrument_type: sanctions_action
+    title: >-
+      On 16 December 2026, OFAC hit a Bahamas trafficking network
+    reference: >-
+      Counter Narcotics Designations; Counter Narcotics and North Korea Designations Removals,
+      ILLICIT-DRUGS-EO14059, SDNTK, DPRK3
+    published: 2026-12-16
+    effective: 2026-12-16
+    deadline: null
+    deadline_type: null
+    source_url: https://ofac.treasury.gov/recent-actions/20261216
+    verified: 2026-12-21
+
+    entity_scope: [all_regulated_firms]
+    functions_affected: [financial_crime, compliance, operations]
+
+    scores:
+      actionability: 5
+      reach: 4
+
+    rationale: >-
+      Seventeen individuals, of whom fifteen are Bahamian, one Jamaican and one Colombian, six
+      Bahamian entities and one aircraft, C6-JET, were added under ILLICIT-DRUGS-EO14059, with
+      removals under SDNTK covering the Panama-based Waked network and under DPRK3 covering one
+      individual. The page lists no new general licences and no new FAQs. Several removal
+      entries repeat the same person or entity under alias or name-order variants, so the count
+      of entries is higher than the count of parties. Actionability 5 under the sanctions
+      designation guidance in rubric.md: the blocking obligation is binding and immediate
+      whatever the practical effect on any one firm.
+
+    required_action: >-
+      Screen against the updated SDN List, confirm the removals are reflected so that restricted
+      measures are not applied to parties no longer listed, and check that alias variants did not
+      create duplicate records in the screening system.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-21-us-004
+    jurisdiction: US
+    regulator: Office of Foreign Assets Control
+    regulator_short: OFAC
+    instrument_type: sanctions_action
+    title: >-
+      On 18 December 2026, OFAC listed Maniac Murder Cult
+    reference: >-
+      Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization
+      Designations, Updates, and Removals; Iran-related General License II; amended Russia-related
+      General License 131M; Russia-related FAQs 1224 and 1225
+    published: 2026-12-18
+    effective: 2026-12-18
+    deadline: null
+    deadline_type: null
+    source_url: https://ofac.treasury.gov/recent-actions/20261218
+    verified: 2026-12-21
+
+    entity_scope: [all_regulated_firms, credit_institutions]
+    functions_affected: [financial_crime, compliance, operations, legal]
+
+    scores:
+      actionability: 5
+      reach: 4
+
+    rationale: >-
+      Nine individuals, 23 entities and one vessel, GAS CONCEPT, were added. They include Maniac
+      Murder Cult, tagged FTO and SDGT, Cuban state-owned enterprises and financial service
+      firms with a linked Panama company, and shipping, petrochemical and trade companies in
+      Turkiye, India, the UAE, Oman, Pakistan, China and Iran listed under IRAN-EO13846. Fifteen
+      parties were removed, six entities and nine vessels. Havin Bank Limited's listing was
+      amended to change its address, add identifiers and add the CUBA-EO14404 tag, and two
+      aliases were removed from Juan Gabriel Rivas Nunez, whose SDGT and TCO tags are
+      unchanged. Iran-related General License II authorises the wind-down of transactions
+      involving U M Khona and Co; the page does not say when it expires. Russia-related General
+      License 131M covers negotiating and entering contingent contracts for the sale of Lukoil
+      International GmbH and related maintenance. Actionability 5 under the sanctions
+      designation guidance in rubric.md. Continues the Iran oil thread at 2026-12-14-us-005.
+
+    required_action: >-
+      Re-screen and block, and separately read the two general licences: the Lukoil International
+      contingent contract authorisation and the U M Khona wind-down both change what is
+      permitted rather than what is prohibited. Read General License II for its expiry date
+      before relying on the wind-down.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-21-us-005
+    jurisdiction: US
+    regulator: >-
+      Consumer Financial Protection Bureau, Board of Governors of the Federal Reserve System and
+      Office of the Comptroller of the Currency
+    regulator_short: CFPB
+    instrument_type: rule_final
+    title: >-
+      By 1 January 2027, HPML appraisal exemption rises to $35,500
+    reference: >-
+      OCC news release 2026-105, joint release, Agencies Announce Dollar Thresholds for Smaller
+      Loan Exemption from Appraisal Requirements for Higher-priced Mortgage Loans
+    published: 2026-11-25
+    effective: 2027-01-01
+    deadline: 2027-01-01
+    deadline_type: compliance_date
+    source_url: https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-105.html
+    verified: 2026-12-21
+
+    entity_scope: [credit_institutions, all_regulated_firms]
+    functions_affected: [compliance, operations, legal]
+
+    scores:
+      actionability: 4
+      reach: 3
+
+    rationale: >-
+      The dollar threshold at or below which a higher-priced mortgage loan is exempt from the
+      special appraisal requirements added to the Truth in Lending Act by the Dodd-Frank Act
+      rises from
+      $34,200 to $35,500, reflecting a 3.9 per cent annual increase in the CPI-W as of 1 June
+      2026. Those requirements generally call for a written appraisal based on a physical
+      interior visit before the loan is made. This record is part of the rebuild of the missing
+      24 to 30 November 2026 window, read on the OCC's copy of the joint release this run.
+      Forward-dated obligation, so effective and deadline carry the same date per Eunice's
+      convention of 10 November 2026. Actionability 4 rather than 5 because the change is binding
+      but contained to one lending control; reach 3 because the affected population is loans at
+      or near the threshold rather than a whole licence category.
+
+    required_action: >-
+      Update the threshold in loan origination systems and appraisal exemption logic with effect
+      from 1 January 2027, and confirm that loans priced in late December are tested against the
+      correct year's figure.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-21-uk-001
+    jurisdiction: UK
+    regulator: Financial Conduct Authority
+    regulator_short: FCA
+    instrument_type: supervisory_statement
+    title: >-
+      On 15 December 2026, FCA dropped its motor finance defence
+    reference: >-
+      FCA statement, the FCA will not defend motor finance scheme legal challenges and sets out
+      no scheme plans
+    published: 2026-12-15
+    effective: null
+    deadline: null
+    deadline_type: null
+    source_url: https://www.fca.org.uk/news/statements/fca-not-defend-motor-finance-scheme-legal-challenges-sets-out-no-scheme-plans
+    verified: 2026-12-21
+
+    entity_scope: [all_regulated_firms, credit_institutions]
+    functions_affected: [compliance, legal, operations, finance, board]
+
+    scores:
+      actionability: 4
+      reach: 4
+
+    rationale: >-
+      The FCA will no longer defend the legal challenges to the motor finance compensation scheme
+      it established at the end of March 2026, having found a further data categorisation
+      inconsistency on top of errors already disclosed. It does not think it likely that the
+      errors combined would significantly change average individual compensation but recognises
+      their impact on the litigation, and it says it is very unlikely to conclude that a new
+      scheme is in the public interest. Once the litigation ends, complaints fall under ordinary
+      handling rules unless a firm has agreed an alternative with the FCA, with eight weeks to
+      respond and a free route to the Financial Ombudsman Service, which would take account of
+      the Supreme Court's Johnson decision and the High Court's Clydesdale decision. Over the
+      following month the FCA will discuss structured lender-specific redress
+      programmes with firms, which could bind Ombudsman decisions, targeting at least what the
+      scheme would have paid plus interest, 100 per cent of commission in the most seriously
+      unfair cases and otherwise the lower of 90 per cent of commission or the adjusted total
+      cost of credit. Firms have provisioned over £7.5 billion and more than two million no
+      redress letters have been sent. The FCA has asked the court and the challengers to stay the
+      litigation until 16 February 2027 and will update by the end of January 2027; the register
+      has no deadline_type for a litigation date, so deadline is null and the date sits here, as
+      at 2026-11-23-uk-003. Actionability 4 because firms must change complaint handling,
+      consumer contact and provisioning now even though no rule changed.
+
+    required_action: >-
+      Prepare to handle complaints under ordinary rules once the litigation ends, unless an
+      individual agreement with the FCA says otherwise, contact consumers who may be owed
+      compensation and have not complained
+      with particular attention to vulnerable customers, re-engage auditors on provisioning, and
+      prepare for a combined supervision and enforcement team.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-21-uk-002
+    jurisdiction: UK
+    regulator: Financial Conduct Authority
+    regulator_short: FCA
+    instrument_type: enforcement
+    title: >-
+      On 18 December 2026, FCA fined Equifax over third-party data
+    reference: >-
+      FCA final notice, Equifax Limited, breach of Principle 2
+    published: 2026-12-18
+    effective: null
+    deadline: null
+    deadline_type: null
+    source_url: https://www.fca.org.uk/news/press-releases/fca-fines-equifax-failures-protect-consumer-credit-data
+    verified: 2026-12-21
+
+    entity_scope: [all_regulated_firms]
+    functions_affected: [compliance, operations, technology, data, legal]
+
+    scores:
+      actionability: 3
+      reach: 2
+
+    rationale: >-
+      Equifax Limited was fined £781,000, reduced by 30 per cent for early settlement from
+      £1,115,740, for breaching Principle 2, which requires a firm to conduct its business with
+      due skill, care and diligence. In April 2025 it entered an agreement with an FCA-authorised
+      claims management company and an unregulated technology firm incorporated in the Middle
+      East. It intended to share consumer credit data only with the authorised firm but dealt
+      only with the unregulated one, which was given direct system access and made 61,386
+      searches of consumers' credit records during the relevant period. Equifax did not check
+      that the authorised firm knew of, had approved or had signed the agreement, suspended
+      access after that firm said it was unaware of it, and later concluded that the unregulated
+      firm had acted fraudulently or at least dishonestly. The FCA points back to its 2020 and
+      2023 letters to the credit reference sector setting out expectations for effective controls
+      and governance. The transferable control is reconciling the entity exercising system access
+      against the entity named in the contract, and confirming with that entity directly. Reach 2
+      because the action touches one firm and a small sector,
+      with actionability 3 because the reasoning generalises to any grant of third-party system
+      access. entity_scope has no value for a credit reference agency or for an unregulated
+      technology provider holding credentials, so all_regulated_firms is the least-wrong value.
+
+    required_action: >-
+      Produce a single list of every third party with live access to systems, and for each the
+      contract that authorises it and the legal entity that signed, then reconcile the two and
+      remediate mismatches.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-21-uk-003
+    jurisdiction: UK
+    regulator: Bank of England
+    regulator_short: BoE
+    instrument_type: rule_final
+    title: >-
+      On 15 December 2026, Bank finalised systemic stablecoin code
+    reference: >-
+      Final sterling-denominated systemic stablecoins policy statement and the Bank of England
+      Systemic Stablecoin Issuer Code of Practice
+    published: 2026-12-15
+    effective: null
+    deadline: null
+    deadline_type: null
+    source_url: https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice
+    verified: 2026-12-21
+
+    entity_scope: [e_money_institutions, payment_service_providers]
+    functions_affected: [compliance, risk, finance, operations, board]
+
+    scores:
+      actionability: 4
+      reach: 2
+
+    rationale: >-
+      The Bank maintained the framework of its June 2026 policy statement and made targeted
+      changes to the Code. Up to 70 per cent of backing assets may be short-term UK government
+      debt with residual maturity up to six months, at least 30 per cent must be held as
+      unremunerated Bank deposits, with notification required if deposits fall below 25 per cent
+      for five consecutive business days or below 20 per cent at any time, and firms recognised
+      as systemic at launch may hold up to 95 per cent in government debt, stepping down to 70
+      per cent as they scale. The earlier holding-limit proposal is replaced by a temporary
+      issuance guardrail initially set at £40 billion, capping total issuance value rather than
+      transaction value. Redemption must occur within 24 hours of a full redemption request with
+      limited exceptions, and issuers may not suspend redemptions on their own initiative.
+      Capital must be at least the higher of six months' operating expenses or the cost of
+      recovery and wind-down, with notification below 110 per cent of the minimum. No interest or
+      income may be paid to holders. Safeguarding relies on statutory trusts dependent on HM
+      Treasury secondary legislation. Effective is null because the Bank states it will formally
+      make the Code only once the enabling powers are in force, so no date exists to record.
+      Actionability 4 for final text awaiting commencement with a defined framework; reach 2
+      because the population is UK issuers recognised by HM Treasury as systemic, which is
+      currently very small. The page is 120,000 characters and was read to character 100,000, so
+      any date in the Code text at Appendix 1 was not read.
+
+    required_action: >-
+      Model the 70 and 30 per cent backing split and the £40 billion issuance guardrail against
+      the business plan, and build the deposit notification triggers at 25 per cent over five
+      consecutive business days and 20 per cent at any time into treasury monitoring before the
+      enabling powers commence.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-21-uk-004
+    jurisdiction: UK
+    regulator: Financial Conduct Authority
+    regulator_short: FCA
+    instrument_type: enforcement
+    title: >-
+      On 18 December 2026, FCA won an order to shut Beauforce down
+    reference: >-
+      FCA news story, FCA secures court order to shut down Beauforce Corporation Limited
+    published: 2026-12-18
+    effective: null
+    deadline: null
+    deadline_type: null
+    source_url: https://www.fca.org.uk/news/news-stories/fca-secures-court-order-shut-down-beauforce-corporation-limited
+    verified: 2026-12-21
+
+    entity_scope: [all_regulated_firms]
+    functions_affected: [compliance, legal]
+
+    scores:
+      actionability: 1
+      reach: 1
+
+    rationale: >-
+      The FCA petitioned the High Court on 21 October 2026 to wind up Beauforce Corporation
+      Limited, a debt management firm, and the Official Receiver has been appointed as
+      liquidator. The FCA had barred the firm from all regulated activities in November 2025 and
+      required it to return the money it held to clients. It says it later found evidence that
+      the firm had failed to return client money and had continued servicing debt management
+      plans despite the restrictions. The page was published on 18 December 2026 and gives no
+      date for the order, no amounts and no customer numbers. Scored 1 and 1 as a firm-specific
+      outcome: the lesson is that restrictions must be obeyed, which gives a firm outside the
+      matter nothing different to do. Continues the thread at 2026-08-23-uk-002, the ban on the
+      firm's former senior manager Howard Duckett.
+
+    required_action: >-
+      None for firms. Recorded for continuity with 2026-08-23-uk-002.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-21-uk-005
+    jurisdiction: UK
+    regulator: Office of Financial Sanctions Implementation
+    regulator_short: OFSI
+    instrument_type: guidelines
+    title: >-
+      On 15 December 2026, OFSI edited general guidance para 5.8
+    reference: >-
+      UK financial sanctions general guidance, update of 15 December 2026
+    published: 2026-12-15
+    effective: 2026-12-15
+    deadline: null
+    deadline_type: null
+    source_url: https://www.gov.uk/government/publications/financial-sanctions-general-guidance
+    verified: 2026-12-21
+
+    entity_scope: [all_regulated_firms]
+    functions_affected: [financial_crime, compliance, legal]
+
+    scores:
+      actionability: 1
+      reach: 5
+
+    rationale: >-
+      OFSI's general guidance, first published 13 February 2024, was updated on 15 December 2026.
+      The update history describes the change only as a factual edit to the drafting of
+      paragraph 5.8 and does not say what changed, and the paragraph itself was not read this
+      run, so nothing is stated here about its substance. Recorded because a dated change to the
+      guidance every UK sanctions compliance function relies on belongs on the calendar even
+      where its content is unread. Actionability 1 because an undescribed drafting edit imposes
+      nothing, reach 5 because the guidance applies to anyone subject to UK financial sanctions,
+      regulated or not. OFSI also published Libya sanctions statutory guidance on 16 December,
+      which is not separately recorded because it was not read.
+
+    required_action: >-
+      Read paragraph 5.8 against the version held in internal sanctions procedures and confirm
+      whether the edit changes any internal wording that quotes it.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-21-eu-001
+    jurisdiction: EU
+    regulator: Council of the European Union
+    regulator_short: Council
+    instrument_type: sanctions_action
+    title: >-
+      On 17 December 2026, EU adopted a 22nd Russia sanctions set
+    reference: >-
+      22nd package of sanctions against Russia; Council Regulation (EU) 2026/2846 amending
+      Regulation (EU) No 833/2014, including Annex IV; Council Implementing Regulation (EU)
+      2026/2829 implementing Regulation (EU) No 269/2014
+    published: 2026-12-17
+    effective: 2026-12-17
+    deadline: null
+    deadline_type: null
+    source_url: https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/
+    verified: 2026-12-21
+
+    entity_scope: [credit_institutions, payment_service_providers, crypto_asset_service_providers, insurers, all_regulated_firms]
+    functions_affected: [financial_crime, compliance, legal, operations, onboarding]
+
+    scores:
+      actionability: 5
+      reach: 5
+
+    rationale: >-
+      The Council adopted the 22nd package with 163 new listings and extended the validity of
+      economic sanctions for 36 months, until the end of December 2029. On the financial side it
+      froze the assets of six more Russian banks, on top of more than 160 already sanctioned, and
+      imposed a transaction ban on 64 further Russian banks and financial institutions along with
+      similar institutions in third countries including Kyrgyzstan, Serbia and Vietnam. It listed
+      crypto operators, platforms and wallets mostly linked to the already sanctioned A7 payment
+      network, activated the crypto anti-circumvention tool for Kyrgyzstan for the first time,
+      and added a criterion for targeting those supporting Russia's crypto asset infrastructure.
+      It added 74 vessels to the shadow fleet list and delisted 11, taking the total to 735,
+      designated 12 shadow fleet enablers in Russia, Comoros, Chile and the UAE, and banned
+      services to LNG and oil tankers insured in Russia. Nineteen entities were added under
+      tighter dual-use restrictions in Annex IV to Regulation 833/2014, including entities in
+      Turkiye, Thailand, the UAE, India and Serbia. EU operators with commercial ties to Russia
+      must periodically report to their national authority key information on aluminium oxide
+      sales to Russia, including total volume, value and origin, and EU nationals may not hold
+      posts in the governing bodies of Russian corporations. Member states must not recognise or
+      enforce Russian court or authority decisions under the strengthened anti-suit provisions.
+      The register's reading is that a 36-month extension removes a renewal date some firms may
+      have used to prompt a review of their Russia controls. The aluminium oxide reporting duty
+      is periodic with no date on the release, so no deadline is recorded for it. effective is
+      the date of adoption; the release does not state entry into force for each act. Continues
+      the thread at 2026-09-28-eu-003.
+
+    required_action: >-
+      Re-screen against the new listings, extend counterparty screening beyond Russian
+      nationality to the named third-country financial institutions, review marine insurance and
+      tanker service relationships against the Russia-insured prohibition, and identify any EU
+      national holding a governing body post in a Russian corporation.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-21-eu-002
+    jurisdiction: EU
+    regulator: >-
+      European Banking Authority, European Insurance and Occupational Pensions Authority and
+      European Securities and Markets Authority
+    regulator_short: EBA
+    instrument_type: supervisory_statement
+    title: >-
+      On 16 December 2026, ESAs named 19 critical ICT providers
+    reference: >-
+      2026 designation of critical ICT third-party providers under the Digital Operational
+      Resilience Act, with the updated List of designated CTPPs
+    published: 2026-12-16
+    effective: null
+    deadline: null
+    deadline_type: null
+    source_url: https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation
+    verified: 2026-12-21
+
+    entity_scope: [all_regulated_firms]
+    functions_affected: [risk, technology, operations, compliance, board]
+
+    scores:
+      actionability: 2
+      reach: 5
+
+    rationale: >-
+      The three European supervisory authorities designated 19 ICT third-party providers as
+      critical under DORA in their 2026 designation process, publishing an updated list the same
+      day. The release describes two changes from the 2025 list, Oracle EMEA Holdings Limited
+      replacing Oracle Nederland BV and Digital Realty Trust replacing InterXion HeadQuarters
+      B.V., both taking effect from 2027 with no date given, which is why effective is null. The
+      designated providers come under the joint DORA oversight framework with the EBA as Lead
+      Overseer. The release does not state any obligation on financial entities. The register's
+      reading is that oversight of a provider transfers nothing from the firm, so
+      substitutability and exit planning remain the firm's own, and that two substitutions
+      within the same corporate groups leave the picture of supervisory concentration
+      unchanged. regulator_short takes EBA because the EBA is Lead Overseer and the release sits
+      in its newsroom, with the other authorities named in regulator, as the joint statement at
+      2026-09-07-us-004 did for its issuing agencies. entity_scope has no value for a critical
+      ICT provider, so all_regulated_firms is least-wrong while the real population is nineteen
+      named providers.
+
+    required_action: >-
+      Reconcile the register of information against the updated list, note the two entity
+      substitutions taking effect in 2027 in contracts and registers, and confirm that board
+      reporting does not present designation as a transfer of resilience risk away from the firm.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-21-eu-003
+    jurisdiction: EU
+    regulator: >-
+      Authority for Anti-Money Laundering and Countering the Financing of Terrorism
+    regulator_short: AMLA
+    instrument_type: consultation_paper
+    title: >-
+      By 19 March 2027, comment on AMLA risk factor guidelines
+    reference: >-
+      Consultation on draft Guidelines on risk factors, Articles 20(3), 32(1), 34(5), 37(3),
+      40(2), 42(2) and 69(5) of Regulation (EU) 2024/1624
+    published: 2026-12-18
+    effective: null
+    deadline: 2027-03-19
+    deadline_type: consultation_close
+    source_url: https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-risk-factors_en
+    verified: 2026-12-21
+
+    entity_scope: [all_regulated_firms, crypto_asset_service_providers, credit_institutions, designated_non_financial_businesses]
+    functions_affected: [financial_crime, compliance, onboarding, risk]
+
+    scores:
+      actionability: 3
+      reach: 5
+
+    rationale: >-
+      AMLA opened a public consultation on draft Guidelines on risk factors and suspicious
+      indicators, bringing seven separate mandates under the Anti-Money Laundering Regulation
+      into a single instrument. The draft sets a common framework for assessing money laundering
+      and terrorist financing risk and identifying suspicious activity, and addresses politically
+      exposed persons, assessment of a customer's net worth where personalised services are
+      provided, and risk from geographic areas outside the EU, with dedicated guidance for
+      crypto-asset service providers on self-hosted wallets and correspondent services. AMLA says
+      most entities will need only the chapters relevant to their own sector, products or
+      services. The consultation closes 19 March 2027 at 23:59 CET. A public hearing is set for 5
+      February, 09:30 to 12:30 CET; the page prints no year, and 2027 is the only 5 February
+      between the opening and closing dates.
+      Actionability 3 per precedent 2026-11-02-uk-002, a consultation that clarifies how firms
+      meet existing requirements rather than introducing new ones, on which firms are expected to
+      evidence a position.
+
+    required_action: >-
+      Run the draft against the existing customer risk model and identify where the model is more
+      permissive than the draft, since those are the positions that will need a documented
+      rationale when the final text lands. Private banking and wealth functions should read the
+      net worth provision for personalised services in particular.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-21-eu-004
+    jurisdiction: EU
+    regulator: >-
+      Authority for Anti-Money Laundering and Countering the Financing of Terrorism
+    regulator_short: AMLA
+    instrument_type: consultation_paper
+    title: >-
+      By 25 February 2027, AMLA fine base amount consultation ends
+    reference: >-
+      Consultation on draft Guidelines on determining the base amount for imposing pecuniary
+      sanctions, under Article 53(11) of Directive (EU) 2024/1640
+    published: 2026-11-25
+    effective: null
+    deadline: 2027-02-25
+    deadline_type: consultation_close
+    source_url: https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-determining-base-amount-imposing-pecuniary-sanctions_en
+    verified: 2026-12-21
+
+    entity_scope: [all_regulated_firms]
+    functions_affected: [compliance, legal, financial_crime, board]
+
+    scores:
+      actionability: 2
+      reach: 5
+
+    rationale: >-
+      AMLA consulted on a common approach for setting the base amount of pecuniary sanctions for
+      AML/CFT breaches, under which supervisors would weigh the severity of the breach, the legal
+      form and category of the obliged entity and a relevant financial metric. The Guidelines do
+      not cover later adjustment for aggravating or mitigating circumstances. The consultation
+      paper is dated 24 November 2026 and the consultation opened on 25 November 2026, closing
+      25 February 2027 at 23:59 CET, with a public hearing on Tuesday 12 January 2027 from 10:00
+      to 12:00 CET, registration required. This record is part of the rebuild of the missing 24
+      to 30 November 2026 window and was read on the consultation page this run. The addressees
+      are supervisors, which is why actionability is 2 rather than 3, but the reach is every
+      obliged entity in the EU because the output is the starting figure for any future fine.
+
+    required_action: >-
+      Respond by 25 February 2027 if the methodology's choice of financial metric would produce a
+      disproportionate base amount for the firm's legal form or category; otherwise read it as the
+      forward price of an AML failure and brief the board accordingly.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-21-eu-005
+    jurisdiction: EU
+    regulator: >-
+      Authority for Anti-Money Laundering and Countering the Financing of Terrorism
+    regulator_short: AMLA
+    instrument_type: consultation_paper
+    title: >-
+      By 26 February 2027, AMLA outsourcing consultation closes
+    reference: >-
+      Consultation on draft Guidelines for reliance, outsourcing and third-party arrangements,
+      Articles 18, 48 and 49 of Regulation (EU) 2024/1624 and Article 54(1) of Regulation (EU)
+      2024/1620
+    published: 2026-11-26
+    effective: null
+    deadline: 2027-02-26
+    deadline_type: consultation_close
+    source_url: https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-reliance-outsourcing-and-third-party-arrangements_en
+    verified: 2026-12-21
+
+    entity_scope: [all_regulated_firms, designated_non_financial_businesses]
+    functions_affected: [compliance, financial_crime, operations, risk, legal]
+
+    scores:
+      actionability: 3
+      reach: 5
+
+    rationale: >-
+      AMLA consulted on draft Guidelines covering outsourcing under Article 18 of the Anti-Money
+      Laundering Regulation, reliance on customer due diligence performed by another obliged
+      entity under Articles 48 and 49, and other third-party arrangements under the AML/CFT and
+      targeted financial sanctions framework, issued as own-initiative guidelines under Article
+      54(1) of Regulation (EU) 2024/1620. They apply to obliged entities in both the financial
+      and non-financial sectors as defined in Article 3 of Regulation (EU) 2024/1624 and to their
+      supervisors, and AMLA also invites input from service providers. The consultation closes 26
+      February 2027 at 23:59 CET, with a public hearing on Wednesday 10 February 2027 from 14:00
+      to 16:00 CET. Part of the rebuild of the missing 24 to 30 November 2026 window, read on the
+      consultation page this run. Actionability 3 as a consultation clarifying how existing
+      requirements are met.
+
+    required_action: >-
+      Map current CDD reliance and outsourcing arrangements against the three categories the
+      draft distinguishes, since arrangements documented as outsourcing are often reliance in
+      substance and carry different responsibility, and respond by 26 February 2027 where the
+      classification would change.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-21-eu-006
+    jurisdiction: EU
+    regulator: European Banking Authority
+    regulator_short: EBA
+    instrument_type: technical_standard
+    title: >-
+      By 1 February 2027, comment on EBA reporting package 4.4
+    reference: >-
+      Final report on revised ITS on supervisory reporting, amending the requirements in
+      Commission Implementing Regulation (EU) 2024/3117, with draft technical package for phase
+      2 of reporting framework v4.4
+    published: 2026-12-18
+    effective: null
+    deadline: 2027-02-01
+    deadline_type: consultation_close
+    source_url: https://www.eba.europa.eu/publications-and-media/press-releases/eba-delivers-simpler-smarter-and-more-proportionate-reporting-requirements
+    verified: 2026-12-21
+
+    entity_scope: [credit_institutions, investment_firms]
+    functions_affected: [finance, data, technology, compliance]
+
+    scores:
+      actionability: 4
+      reach: 4
+
+    rationale: >-
+      The EBA published its final proposals to revise the ITS on supervisory reporting and
+      submitted them to the European Commission, which is expected to adopt them in the first
+      half of 2027. They deliver a 53 per cent net reduction in reporting data points, with
+      lower frequencies, more proportionality for small and non-complex institutions, and stress
+      testing and supervisory benchmarking collections integrated into the framework. The first
+      reporting is expected for the reference date of 31 December 2027, with liquidity, asset
+      encumbrance, supervisory benchmarking and ESG reporting following for 31 December 2028.
+      The 1 February 2027 deadline is for comments on the draft technical package and glossary
+      only, covering 22 updated or new modules, validation rules, the data point model and
+      taxonomies; the proposals themselves are final and not open for comment. The EBA plans to
+      finalise the package in March 2027. Actionability 4 under rubric.md as amended on
+      2026-10-06, final text with only adoption outstanding, as at 2026-10-06-eu-001. Reach 4 as
+      a defined set of licence categories. Continues the thread at 2026-11-09-eu-002, scored 2
+      when the ITS was still a draft.
+
+    required_action: >-
+      Test the draft technical package against the firm's reporting build and comment by 1
+      February 2027. Plan to the 31 December 2027 and 31 December 2028 reference dates, and
+      check whether any data point being removed is one the firm uses internally.
+
+    status: open
+    supersedes: null
+
+  - id: 2026-12-21-eu-007
+    jurisdiction: EU
+    regulator: European Banking Authority
+    regulator_short: EBA
+    instrument_type: consultation_paper
+    title: >-
+      By 15 March 2027, EBA MREL estimation RTS consultation ends
+    reference: >-
+      Consultation on amendments to the draft RTS widening the P2R and CBR estimation methodology
+      for setting MREL
+    published: 2026-12-15
+    effective: null
+    deadline: 2027-03-15
+    deadline_type: consultation_close
+    source_url: https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-amendments-rts-expanding-scope-methodology-estimating-p2r-and-cbr-mrel-setting
+    verified: 2026-12-21
+
+    entity_scope: [credit_institutions, investment_firms]
+    functions_affected: [finance, risk, compliance]
+
+    scores:
+      actionability: 2
+      reach: 3
+
+    rationale: >-
+      The EBA consulted on amendments to the draft regulatory technical standards on estimating
+      the Pillar 2 requirement and combined buffer requirement when setting the minimum
+      requirement for own funds and eligible liabilities, running until 15 March 2027. They
+      extend the 2020 methodology to entities that are not themselves resolution entities and to
+      cases where the requirement applies on a perimeter different from prudential
+      consolidation, and support powers over the related maximum distributable amount. A public
+      hearing is set for 1 February 2027, 14:00 to 16:00, with registration by 28 January 2027.
+      The drafting relies as far as possible on methodology resolution authorities already use.
+      Actionability 2 as a proposal not in force, and reach 3 as a sub-population. Recorded for
+      the closing date.
+
+    required_action: >-
+      Refer to resolution and treasury rather than to financial crime. Groups with
+      non-resolution entities should check how the estimate would change, and respond by 15
+      March 2027 if needed.
+
+    status: open
+    supersedes: null
