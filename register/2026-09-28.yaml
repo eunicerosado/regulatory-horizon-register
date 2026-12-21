@@ -94,16 +94,14 @@ items:
     regulator_short: Council
     instrument_type: sanctions_action
     title: >-
-      Council prolongs the Ukraine territorial-integrity listings for three
-      years, to 22 September 2029, covering more than 3,000 persons and
-      entities
+      By 22 September 2029, EU Ukraine listings lapse or renew
     reference: Council Decision 2014/145/CFSP; Council Regulation (EU) No 269/2014
     published: 2026-09-22
     effective: null
     deadline: 2029-09-22
     deadline_type: expiry
     source_url: https://www.consilium.europa.eu/en/press/press-releases/2026/09/22/ukraine-s-territorial-integrity-eu-extends-individual-listings-for-further-three-years/
-    verified: 2026-09-28
+    verified: 2026-12-21
 
     entity_scope:
       - all_regulated_firms
@@ -117,19 +115,23 @@ items:
       reach: 5
 
     rationale: >-
-      The restrictive measures against those undermining Ukraine's territorial
-      integrity, sovereignty and independence are prolonged for three years,
-      with a new expiry of 22 September 2029, recorded in the deadline field
-      as an expiry. They cover more than 3,000 individuals and entities and
-      comprise travel restrictions, asset freezes and a prohibition on making
-      funds or economic resources available. In the course of the renewal the
-      Council removed three deceased persons and discontinued the listings of
-      three individuals and one entity. The release does not state the
-      previous renewal period, so the change to note is the three-year
-      horizon itself: the Council's renewal date no longer prompts a periodic
-      re-check of these screening records, and that refresh now depends on the
-      firm's own review calendar. The delistings arrive as an amendment inside
-      the renewal rather than as a new tranche.
+      The Council prolonged for another 36 months, until 22 September 2029, the
+      restrictive measures targeting those responsible for undermining or threatening
+      the territorial integrity, sovereignty and independence of Ukraine. The new expiry
+      is recorded in the deadline field. The measures apply to more than 3,000
+      individuals and entities and comprise travel restrictions for natural persons,
+      asset freezes and a ban on making funds or other economic resources available. In
+      the context of the review the Council did not renew the listings of three
+      individuals and one entity and removed three deceased persons. The reference gives
+      the two base acts linked from the release, which does not cite the renewing act.
+      The register's reading is that a three-year horizon means the renewal date no
+      longer prompts a frequent re-check of these screening records, so the refresh
+      depends on the firm's own review calendar. The thread continues at
+      2026-12-21-eu-001. Verification on 2026-12-21 read the release: it marked the
+      point about the renewal date as the register's reading, since the release does not
+      make it, restored undermining or threatening and the limit of the travel
+      restrictions to natural persons, said that the reference does not name the renewing
+      act, and retitled the record to open with its deadline.
 
     required_action: >-
       Confirm the delistings made in this renewal have been applied to
@@ -206,15 +208,14 @@ items:
     regulator_short: ESMA
     instrument_type: supervisory_statement
     title: >-
-      ESMA sets a Union Strategic Supervisory Priority on digital innovation
-      from 2027, covering how supervised firms deploy AI and tokenisation
+      On 23 September 2026, ESMA set a digital innovation priority
     reference: null
     published: 2026-09-23
     effective: null
     deadline: null
     deadline_type: null
     source_url: https://www.esma.europa.eu/press-news/esma-news/esma-sets-new-supervisory-priority-digital-innovation-2027
-    verified: 2026-09-28
+    verified: 2026-12-21
 
     entity_scope:
       - investment_firms
@@ -230,18 +231,22 @@ items:
       reach: 4
 
     rationale: >-
-      A new Union Strategic Supervisory Priority on digital innovation, to run
-      from 2027 - month not yet stated, so no date is recorded in the
-      effective field - covering how supervised entities deploy artificial
-      intelligence and tokenisation, delivered jointly with national competent
-      authorities. ESMA's stated aim is to ensure supervisors have the
-      expertise and capacity to oversee the use of new technologies. A Union
-      Strategic Supervisory Priority means national supervisors ask the same
-      questions in the same period, so the questions are being written now.
-      Because the stated constraint is supervisory capability, the first
-      examinations are likely to test what can be assessed in a meeting -
-      documentation, explainability and human oversight - rather than model
-      performance. Direction of travel, hence actionability 2.
+      ESMA will launch a new Union Strategic Supervisory Priority on digital innovation
+      from 2027, with no month on the page, so effective is null. Its aim is to ensure
+      supervisors have the expertise and capacity to oversee the use of new technologies.
+      The initial focus, in collaboration with national competent authorities, will be how
+      supervised entities use artificial intelligence and tokenisation, and ESMA says it
+      will remain flexible as technology develops. It will run alongside the priority on
+      cyber and operational resilience, in place since 2025, while the ESG disclosures
+      priority launched in 2023 is concluding. The factsheet linked from the page was not
+      read. The register's reading is that firms will first be asked for documentation,
+      explainability and human oversight; the page says nothing about examinations or what
+      they will test. Actionability 2 as direction of travel. Verification on 2026-12-21
+      read the page: it marked that reading as the register's own, removed statements that
+      national supervisors will ask the same questions in the same period and that those
+      questions are being written now, which the page does not say, recorded that AI and
+      tokenisation are the initial focus rather than the whole scope, and added the two
+      neighbouring priorities.
 
     required_action: >-
       Inventory AI and tokenisation use cases in scope, including AI components
@@ -258,15 +263,16 @@ items:
     regulator_short: AMLA
     instrument_type: consultation_paper
     title: >-
-      AMLA consults on draft RTS on cross-border information exchange between
-      Financial Intelligence Units, closing 6 October
-    reference: null
+      By 6 October 2026, comment on AMLA FIU information RTS
+    reference: >-
+      Consultation paper, draft RTS under Article 31(3) AMLD, on cross-border
+      information exchange between Financial Intelligence Units
     published: 2026-07-06
     effective: null
     deadline: 2026-10-06
     deadline_type: consultation_close
-    source_url: https://www.amla.europa.eu/policy/public-consultations
-    verified: 2026-09-29
+    source_url: https://www.amla.europa.eu/policy/public-consultations/consultation-draft-rts-cross-border-information-exchange-between-financial-intelligence-units_en
+    verified: 2026-12-21
 
     entity_scope:
       - all_regulated_firms
@@ -280,19 +286,25 @@ items:
       reach: 3
 
     rationale: >-
-      Consultation on draft Regulatory Technical Standards on cross-border
-      information exchange between Financial Intelligence Units. Opened 6 July;
-      closes 6 October 2026 at 23:59 CEST. Recorded this week, although
-      published earlier, because the close falls inside the 60-day calendar;
-      it was the only AMLA consultation still open as at the 28 September
-      edition. The standards govern exchange between FIUs rather than
-      reporting by firms, so the population with most at stake is firms filing
-      into more than one national FIU, whose reports may travel between them.
+      Consultation on draft Regulatory Technical Standards setting harmonised criteria for
+      identifying when a report of suspicions concerns another Member State, and for
+      transmitting it between Financial Intelligence Units. It opened on 6 July and closed
+      on 6 October 2026 at 23:59 CEST; the page says results will follow. AMLA states that
+      the rules place no direct obligations on private companies, though practitioners
+      were welcome to respond. Recorded in the 28 September week, although published
+      earlier, because the close fell inside the 60-day calendar. The register's reading is
+      that the firms with most interest are those filing into more than one national FIU,
+      whose reports may travel between them; that is why reach is 3 and actionability 2
+      although no firm is bound. Verification on 2026-12-21 read the consultation's own
+      page, which replaces the index page in source_url: it added AMLA's statement that
+      the rules bind no private company, the most important fact for a reader and missing
+      from the record, stated what the criteria cover, marked the point about multi-FIU
+      filers as the register's reading, and retitled the record to open with its deadline.
 
     required_action: >-
-      Respond by 6 October 2026, 23:59 CEST, if at all. MLROs and SAR teams
-      filing into more than one FIU should read the draft for how their
-      reports would be shared.
+      None. The consultation has closed and the rules place no direct obligations on
+      firms. MLROs filing into more than one FIU may wish to read the results when
+      published.
 
     status: open
     supersedes: null
@@ -428,15 +440,16 @@ items:
     regulator_short: EBA
     instrument_type: report
     title: >-
-      EBA sets out four priorities for the Commission's MiCA review, led by
-      multi-issuer stablecoin schemes involving third-country issuers
-    reference: null
+      On 24 September 2026, EBA urged tighter multi-issuer rules
+    reference: >-
+      EBA response to the European Commission's targeted consultation on the review of
+      Regulation (EU) 2023/1114 (MiCA)
     published: 2026-09-24
     effective: null
     deadline: null
     deadline_type: null
     source_url: https://www.eba.europa.eu/publications-and-media/press-releases/eba-identifies-priorities-review-mica
-    verified: 2026-09-29
+    verified: 2026-12-21
 
     entity_scope:
       - crypto_asset_service_providers
@@ -453,31 +466,30 @@ items:
       reach: 4
 
     rationale: >-
-      Four priorities put to the European Commission ahead of its review of the
-      Markets in Crypto-Assets Regulation: strengthening the framework for
-      multi-issuer stablecoin schemes involving third-country issuers, which the
-      EBA describes as carrying significant to very significant risks, together
-      with a review of reserve requirements; clarifying scope and definitions,
-      where classification difficulties create avoidable costs and delays in
-      product roll-out; regulating crypto-asset lending, particularly where
-      providers facilitate access to decentralised finance protocols; and
-      strengthening the reporting framework for issuers and crypto-asset service
-      providers. Actionability 2 because this is advice toward a future review
-      rather than a change, but the planning assumptions move now. The
-      multi-issuer point is the one with money attached: where the same token is
-      issued inside and outside the EU, the EU-regulated leg carries the
-      redemption promise while part of the reserve and the issuance discipline
-      sit under another regime. The lending priority closes a perimeter argument
-      several CASPs have built product on, namely that facilitating access to
-      DeFi is non-custodial and therefore out of scope. The EBA frames none of
-      this as AML, but classification determines which obliged-entity
-      obligations attach, so the financial crime consequence arrives second.
+      The EBA's response to the Commission's targeted consultation on the review of the
+      Markets in Crypto-Assets Regulation. It assesses the existing requirements for
+      issuers of asset-referenced and e-money tokens as broadly appropriate, then
+      recommends that the Commission consider strengthening the framework for third-country
+      multi-issuer schemes, which it says pose significant to very significant risks;
+      review reserve requirements, notably the minimum held as deposits; clarify scope and
+      definitions, where classification results in avoidable costs and delays for firms;
+      consider regulating crypto-asset lending, including where providers facilitate access
+      to decentralised lending protocols; and review the reporting framework for issuers
+      and service providers. Actionability 2 because this is advice toward a future review
+      rather than a change. The register's reading is that classification also decides
+      which anti-money laundering obligations attach, a consequence the release does not
+      raise. Instrument type is report, as at 2026-10-06-eu-002. Verification on 2026-12-21
+      read the release: it added the finding that existing issuer requirements are broadly
+      appropriate, which was missing, replaced strengthening with reviewing for the
+      reporting framework, dropped the count of four priorities, which the release does
+      not state, recorded the document as a consultation response, and removed statements
+      about how redemption and reserves split between co-issuers and about firms having
+      built products on a scope argument, neither of which is in the release.
 
     required_action: >-
-      Issuers operating a scheme with a non-EU co-issuer, and CASPs offering
-      lending, yield or routed access to DeFi, should establish now which leg of
-      the structure would be answerable in the EU under each priority, rather
-      than after the review reports.
+      Monitor the Commission's review. Issuers in a scheme with a non-EU co-issuer, and
+      providers offering or facilitating crypto-asset lending, should identify which
+      activities would be affected if the recommendations were taken up.
 
     status: open
     supersedes: null
