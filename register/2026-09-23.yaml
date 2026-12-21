@@ -95,15 +95,14 @@ items:
     regulator_short: FCA
     instrument_type: supervisory_statement
     title: >-
-      FCA says it supported raising the Defence Against Money Laundering SAR threshold
-      to £3,000, producing fewer low-value reports
+      On 17 September 2026, FCA said it backed £3,000 DAML limit
     reference: null
     published: 2026-09-17
     effective: null
     deadline: null
     deadline_type: null
     source_url: https://www.fca.org.uk/news/speeches/financial-crime-protecting-hive
-    verified: 2026-12-14
+    verified: 2026-12-21
 
     entity_scope:
       - all_regulated_firms
@@ -113,7 +112,7 @@ items:
       - operations
 
     scores:
-      actionability: 4
+      actionability: 2
       reach: 5
 
     rationale: >-
@@ -134,10 +133,11 @@ items:
       threshold when the speech says the FCA supported raising it, and removed a
       statement that below the threshold a consent request is no longer available as a
       statutory defence, which the speech does not say and which states the legal effect
-      of the threshold more firmly than the source allows. Actionability 4 was set when
-      the record was written and is left unchanged; a statement in a speech is closer to
-      the level 3 or 2 description in rubric.md, and the score is flagged for review
-      rather than changed on this pass.
+      of the threshold more firmly than the source allows. Rescored on 2026-12-21, after
+      re-reading the speech, from actionability 4 to 2: a 4 in rubric.md needs a binding
+      obligation or final text, and a 3 needs a supervisory expectation firms must
+      evidence, while the speech mentions the threshold only as an example of a change
+      already made. The band moves from High to Medium.
 
     required_action: >-
       Confirm the change and its commencement from the published instrument before
