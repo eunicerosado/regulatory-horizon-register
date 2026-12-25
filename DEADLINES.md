@@ -1,25 +1,24 @@
 # Deadlines
 
-Open items falling due in the next 60 days, as at 2026-12-24.
+Open items falling due in the next 60 days, as at 2026-12-25.
 
 | Date | Days | Jur. | Regulator | What | Type | Materiality |
 |------|------|------|-----------|------|------|-------------|
-| 2026-12-24 | 0 | UK | FCA | [By 24 December 2026, comment on FCA Financial Crime Guide](https://www.fca.org.uk/publications/consultation-papers/cp26-38-financial-crime-guide-updates) | consultation close | Medium |
-| 2026-12-30 | 6 | US | FinCEN | [By 30 December 2026, file reports FinCEN order deferred](https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf) | reporting date | High |
-| 2026-12-31 | 7 | EU | EBA | [By 31 December 2026, comment on EBA op risk framework rules](https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-draft-technical-standards-institutions-operational-risk-management) | consultation close | Medium |
-| 2026-12-31 | 7 | UK | FCA | [By 31 December 2026, firms must register interest to join...](https://www.fca.org.uk/news/press-releases/fca-explore-quantum-computing-tackle-financial-crime) | consultation close | Low |
-| 2027-01-01 | 8 | US | CFPB | [By 1 January 2027, HPML appraisal exemption rises to $35,500](https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-105.html) | compliance date | Medium |
-| 2027-01-04 | 11 | US | FinCEN | [By 4 January 2027, comment on FinCEN UBL UAE measure](https://www.fincen.gov/news/news-releases/operation-economic-outcast-targets-uae-branches-pakistan-based-bank) | consultation close | Medium |
-| 2027-01-09 | 16 | US | FinCEN | [By 9 January 2027, MEXC transmittal ban takes effect](https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-order-prohibiting-certain-transmittals-funds-involving-mexc-global) | compliance date | High |
-| 2027-01-18 | 25 | US | OCC | [By 18 January 2027, OCC stablecoin issuer rule takes effect](https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html) | application date | High |
-| 2027-01-19 | 26 | US | FinCEN | [By 19 January 2027, comment on FinCEN's new CDD trigger](https://www.fincen.gov/news/news-releases/fincen-issues-proposed-rule-strengthen-customer-due-diligence-requirements-covered-financial-institutions) | consultation close | Medium |
-| 2027-01-22 | 29 | US | OFAC | [By 22 January 2027, OFAC GL 5BB opens PDVSA 2020 bond deals](https://ofac.treasury.gov/recent-actions/20261210) | application date | High |
-| 2027-01-22 | 29 | UK | FCA | [By 22 January 2027, comment on FCA ending certification](https://www.fca.org.uk/publications/consultation-papers/cp26-37-senior-managers-certification-regime-review-phase-2) | consultation close | Medium |
-| 2027-01-22 | 29 | UK | PRA | [By 22 January 2027, comment on PRA senior manager reforms](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/october/review-of-the-smcr-phase-two-consultation-paper) | consultation close | Medium |
-| 2027-01-25 | 32 | US | SEC | [By 25 January 2027, comment on the SEC's CAT takeover](https://www.sec.gov/newsroom/press-releases/2026-117-sec-issues-proposal-restructure-consolidated-audit-trail) | consultation close | Medium |
-| 2027-01-26 | 33 | UK | FCA | [By 26 January 2027, comment on FCA claims market study](https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market) | consultation close | Medium |
-| 2027-02-01 | 39 | UK | HMT | [By 1 February 2027, crypto firms apply correspondent EDD](https://www.legislation.gov.uk/uksi/2026/621/made) | compliance date | High |
-| 2027-02-01 | 39 | EU | EBA | [By 1 February 2027, comment on EBA reporting package 4.4](https://www.eba.europa.eu/publications-and-media/press-releases/eba-delivers-simpler-smarter-and-more-proportionate-reporting-requirements) | consultation close | High |
-| 2027-02-07 | 45 | UK | PRA | [By 7 February 2027, comment on PRA threshold indexation](https://www.bankofengland.co.uk/news/2026/october/regulatory-thresholds-set-to-shift-to-automatic-increases) | consultation close | Medium |
-| 2027-02-12 | 50 | UK | ICO | [By 12 February 2027, health leaders review records access](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/uk-health-sector-warned-to-tackle-medical-record-snooping/) | compliance date | Medium |
-| 2027-02-12 | 50 | EU | ESMA | [By 12 February 2027, respond to ESMA active account review](https://www.esma.europa.eu/press-news/esma-news/esma-seeks-market-input-assess-effectiveness-active-account-requirement) | consultation close | Medium |
+| 2026-12-30 | 5 | US | FinCEN | [By 30 December 2026, file reports FinCEN order deferred](https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf) | reporting date | High |
+| 2026-12-31 | 6 | EU | EBA | [By 31 December 2026, comment on EBA op risk framework rules](https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-draft-technical-standards-institutions-operational-risk-management) | consultation close | Medium |
+| 2026-12-31 | 6 | UK | FCA | [By 31 December 2026, firms must register interest to join...](https://www.fca.org.uk/news/press-releases/fca-explore-quantum-computing-tackle-financial-crime) | consultation close | Low |
+| 2027-01-01 | 7 | US | CFPB | [By 1 January 2027, HPML appraisal exemption rises to $35,500](https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-105.html) | compliance date | Medium |
+| 2027-01-04 | 10 | US | FinCEN | [By 4 January 2027, comment on FinCEN UBL UAE measure](https://www.fincen.gov/news/news-releases/operation-economic-outcast-targets-uae-branches-pakistan-based-bank) | consultation close | Medium |
+| 2027-01-09 | 15 | US | FinCEN | [By 9 January 2027, MEXC transmittal ban takes effect](https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-order-prohibiting-certain-transmittals-funds-involving-mexc-global) | compliance date | High |
+| 2027-01-18 | 24 | US | OCC | [By 18 January 2027, OCC stablecoin issuer rule takes effect](https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html) | application date | High |
+| 2027-01-19 | 25 | US | FinCEN | [By 19 January 2027, comment on FinCEN's new CDD trigger](https://www.fincen.gov/news/news-releases/fincen-issues-proposed-rule-strengthen-customer-due-diligence-requirements-covered-financial-institutions) | consultation close | Medium |
+| 2027-01-22 | 28 | US | OFAC | [By 22 January 2027, OFAC GL 5BB opens PDVSA 2020 bond deals](https://ofac.treasury.gov/recent-actions/20261210) | application date | High |
+| 2027-01-22 | 28 | UK | FCA | [By 22 January 2027, comment on FCA ending certification](https://www.fca.org.uk/publications/consultation-papers/cp26-37-senior-managers-certification-regime-review-phase-2) | consultation close | Medium |
+| 2027-01-22 | 28 | UK | PRA | [By 22 January 2027, comment on PRA senior manager reforms](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/october/review-of-the-smcr-phase-two-consultation-paper) | consultation close | Medium |
+| 2027-01-25 | 31 | US | SEC | [By 25 January 2027, comment on the SEC's CAT takeover](https://www.sec.gov/newsroom/press-releases/2026-117-sec-issues-proposal-restructure-consolidated-audit-trail) | consultation close | Medium |
+| 2027-01-26 | 32 | UK | FCA | [By 26 January 2027, comment on FCA claims market study](https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market) | consultation close | Medium |
+| 2027-02-01 | 38 | UK | HMT | [By 1 February 2027, crypto firms apply correspondent EDD](https://www.legislation.gov.uk/uksi/2026/621/made) | compliance date | High |
+| 2027-02-01 | 38 | EU | EBA | [By 1 February 2027, comment on EBA reporting package 4.4](https://www.eba.europa.eu/publications-and-media/press-releases/eba-delivers-simpler-smarter-and-more-proportionate-reporting-requirements) | consultation close | High |
+| 2027-02-07 | 44 | UK | PRA | [By 7 February 2027, comment on PRA threshold indexation](https://www.bankofengland.co.uk/news/2026/october/regulatory-thresholds-set-to-shift-to-automatic-increases) | consultation close | Medium |
+| 2027-02-12 | 49 | UK | ICO | [By 12 February 2027, health leaders review records access](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/uk-health-sector-warned-to-tackle-medical-record-snooping/) | compliance date | Medium |
+| 2027-02-12 | 49 | EU | ESMA | [By 12 February 2027, respond to ESMA active account review](https://www.esma.europa.eu/press-news/esma-news/esma-seeks-market-input-assess-effectiveness-active-account-requirement) | consultation close | Medium |
